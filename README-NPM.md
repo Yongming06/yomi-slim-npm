@@ -111,8 +111,29 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
   - `/audio/**` 音效与语音；
   - `/font/**` 字体；
   - `/extension/**` 扩展内容。
+  - `theme/**` 不受影响：它已在仓库里，未执行 `fetch-assets` 也有样式。
 
-   `theme/**` 不受影响：它在仓库里，未执行 `fetch-assets` 也有样式。
+### 5.1 实测已知 404（CHARLOAD02 · 全新目录 + 真浏览器 CDP 采集）
+
+验收口径：全新目录 `npm install` → `npm run fetch-assets`（2503 文件 / 224.3 MB，其中 theme 104）→
+`npm run build:lean` → `npm run start`（`127.0.0.1:3000`）；用 CDP 打开 `Network` / `Runtime` / `Log` 三域录全过程。
+首页共 **3 次导航**（首次 + service worker 接管后的自刷新）、821 个响应：HTTP 4xx **6 条**（去重 5 类，见下表）；
+`console.error` **0 条**、`exceptionThrown` **0 条**、`武将包《…》加载失败` **0 条**、`character/*.js` **32/32 = 200**；
+`/character/<name>/index.js` 兼容 shim 抽测 `bingshi` / `standard` / `shenhua` / `yomi_char_ba` 均 200。
+
+| # | 请求 | 次数 | 分类 | 成因（file:line / 证据） |
+|---|---|---|---|---|
+| 1 | `/preload.js` | 2 | 噪音（预期 404） | `apps/core/noname/entry.ts:71` 用动态 `import("/preload.js")` 探测 Electron 预加载；失败即回退 `init/browser.js` |
+| 2 | `/favicon.ico` | 1 | 噪音 | 仓库与构建产物都没有 favicon |
+| 3 | `/theme/style/card` | 1 | **上游同款**（非缺文件） | `game/config.json` 无 `card_style` 键（本仓与 APK 内同文件 **sha256 全等**：`112e7fbe87075eed…`）；`lib.init.css()` 的 `file` 为空时不拼 `/<file>.css`（`noname/library/init/index.js:173`），`<link>` 指向目录 ⇒ 404。样式本身齐全：`/theme/style/card/default.css` = 200 |
+| 4 | `/image/background/ol_bg.jpg` | 1 | **lite 真缺**（容忍） | 首次启动把背景写成 `ol_bg`（`noname/library/init/index.js:525`）；lite APK `image/background/` 只有 3 张，无 `ol_bg.jpg` |
+| 5 | `/audio/background/music_default.mp3` | 1 | **lite 真缺**（容忍） | `game/config.json` 的 `background_music: "music_default"`；lite APK `audio/background/` 只有 2 首，无 `music_default.mp3` |
+
+另有一条**非 404** 的一次性 MIME 报错：`/jit-test.ts` 在首次访问（SW 未接管）时被静态服务以 `text/plain` 返回，
+模块导入被拒；jit 插件的 service worker 接管后同一文件以 `text/javascript` 200 返回，属自愈噪音。
+
+`curl /theme/style/card` **不可能 200**：它是目录，`scripts/serve.mjs` 对目录只尝试 `index.html`；
+需要验证样式请 curl `/theme/style/card/default.css`。
 - 已知小瑕疵（**上游同款行为，不影响启动**）：`dist/index.html` 的 importmap 里 `pinyin-pro` 指向
   `/node_modules/pinyin-pro/dist/index.js`，而 Vite 实际产出的是 `dist/node_modules/pinyin-pro/dist/esm/index.js`；
   当前构建产物中**没有任何裸 `pinyin-pro` import**，所以不会被请求。若要给扩展用裸导入，请改 importmap 指向 `esm/index.mjs`。
