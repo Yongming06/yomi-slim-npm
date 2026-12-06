@@ -37,6 +37,8 @@ export async function assemble(): Promise<void> {
         await fs.cp("README.md", "dist/README.md");
     }
 
+    await addCharacterIndexStubs();
+
     const { fixDist } = await import("./postbuild-fix.ts");
     fixDist();
 
@@ -48,4 +50,29 @@ export async function assemble(): Promise<void> {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.filename)) {
     await assemble();
+}
+
+/**
+ * 兼容 shim：为每个武将包额外产出 `dist/character/<name>/index.js`（re-export 同名平铺产物）。
+ *
+ * 背景（CHARLOAD01）：`apps/core/noname/init/import.ts:9` 在生产构建里按
+ *   `/character/${name}` + `.js` → `/character/<name>.js` 加载；
+ * 但 AI Studio 预览环境实测请求的是 `/character/<name>/index.js`（DEV 分支形态）。
+ * 无论哪条分支，补一个「同名目录 + index.js 转出口」都能命中，且不改任何玩法代码。
+ * 只生成转出口（不复制文件），体积可忽略。
+ */
+async function addCharacterIndexStubs(): Promise<void> {
+    const src = path.join(root, "dist", "character");
+    if (!existsSync(src)) return;
+    const entries = await fs.readdir(src, { withFileTypes: true });
+    let n = 0;
+    for (const ent of entries) {
+        if (!ent.isFile() || !ent.name.endsWith(".js")) continue;
+        const name = ent.name.slice(0, -3);
+        const dir = path.join(src, name);
+        await fs.mkdir(dir, { recursive: true });
+        await fs.writeFile(path.join(dir, "index.js"), `export { default } from "../${name}.js";\n`, "utf8");
+        n++;
+    }
+    console.log(`[assemble] 武将包兼容 shim：${n} 个 character/<name>/index.js`);
 }
