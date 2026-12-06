@@ -6,4 +6,5 @@ packages/jit/dist/
 .DS_Store
 Thumbs.db
 package-lock.json
+.cache/
 .npm/

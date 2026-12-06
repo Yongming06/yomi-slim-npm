@@ -42,3 +42,13 @@ noname.ico
 # localStorage.json
 # 单包 npm 工程：资源目录留空占位（构建脚本会复制该目录到 dist/extension）
 !extension/.gitkeep
+
+# 资源由 `npm run fetch-assets` 拉取（245 MB），不入 git；只保留空占位
+image/*
+!image/.gitkeep
+audio/*
+!audio/.gitkeep
+font/*
+!font/.gitkeep
+extension/*
+!extension/.gitkeep

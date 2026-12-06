@@ -14,6 +14,7 @@
 
 ```bash
 npm install --no-audit --no-fund   # 安装依赖（约 240 个包）
+npm run fetch-assets               # 拉取卡图/立绘/音效/字体（245 MB，见 §5；可选但推荐）
 npm run build                      # 构建到 dist/（产出 dist/index.html）
 npm run start                      # 静态服务：http://0.0.0.0:3000/
 ```
@@ -24,6 +25,8 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 |---|---|
 | `npm run dev` | Vite dev server（`0.0.0.0:3000`）+ 文件后端（`127.0.0.1:8089`，`/readFile` `/writeFile` 等 dev 接口） |
 | `npm run serve` | 等同 `npm run start`（只起静态服务，不重新构建） |
+| `npm run fetch-assets` | 从 vc40 Release 下载资源包并解出 `apps/core/{image,audio,font,extension}/`（幂等；`-- --force` 强制重解） |
+| `npm run preview` | 构建 + 起服务（等价 `npm run build && npm run start`） |
 | `npm run clean` | 删除 `dist/`、`apps/core/dist/`、`packages/jit/dist/` |
 
 环境变量（`npm run start` / `serve`）：`HOST`（默认 `0.0.0.0`）、`PORT`（默认 `3000`）、`SERVE_DIR`（默认 `dist`）。
@@ -44,7 +47,9 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 │   ├── fs/                 # dev 用文件后端（fastify；`npm run dev` 起在 8089）
 │   ├── server/             # 联机服务端源码（不参与本构建，保留备查）
 │   └── extension/          # 空（扩展包脚手架未承接，见 §5）
+├── .cache/                 # 下载缓存（APK + manifest，git 忽略）
 ├── scripts/
+│   ├── fetch-assets.mjs    # 资源拉取：下载 245 MB APK → 校验 → 解包（零额外依赖）
 │   ├── build.ts            # 构建总入口：jit → apps/core → 合并 dist → postbuild-fix
 │   ├── build-jit.ts        # 用 tsup API 构建 packages/jit
 │   ├── dev.ts              # 并发起 fs 后端 + vite dev
@@ -82,11 +87,23 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 | 7 | `[vite:define] remove C:\...\Temp\esbuild-xxx: Access is denied.` | **宿主环境坑（非本仓库逻辑）**：esbuild 在 transform 大文件（本例 `eslint-linter-browserify/linter.mjs`，4.1 MB）时会写临时文件再删；在 **DSH 工作区路径下**删除必失败。同一份 `esbuild.exe`（sha256 相同、0.27.3/0.27.7 均试）放到工作区外（`D:\tmp-esb-test`、`%TEMP%`）即正常 | **构建放到工作区外目录执行**（本仓库验收即如此）；代码层面无需改动。若再遇到，用 `npm run build` 的日志定位是否又是该路径问题 |
 | 8 | `npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts` | npm 11.19 新增安装脚本白名单（`esbuild`/`core-js-bundle` 的 postinstall 未执行） | 不影响：esbuild 的平台二进制来自 optionalDependency `@esbuild/win32-x64`，postinstall 只是校验；`core-js-bundle` 的 postinstall 只是捐赠提示。无需 `install-scripts approve` |
 | 9 | 构建末尾 `fatal: not a git repository` | `apps/core/scripts/build.ts` 的 `writeBuildInfo()` 会取 `git rev-parse HEAD`，非 git 环境取不到 | 已 try/catch，commit 记 `local`，属预期。正式发布时在 git 仓库内构建即可带上 commit |
+| 10 | 解包后中文文件名乱码（`dc_zhangyì.mp3` → `dc_zhangy├¼.mp3`） | APK 内 **0 条 zip 条目带 UTF-8 flag（bit 11）**，按规范应视为 cp437；打包工具实际写的是 UTF-8 字节 | 对无 flag 的名字**直接按 UTF-8 解码**（等价 Python `name.encode("cp437").decode("utf-8")`），出现替换符再回退 latin1；`scripts/fetch-assets.mjs` 已内置 |
 
 ## 5. 裁剪说明与已知 404
 
-- 仓库**不含** `image/`、`audio/`、`font/`、`extension/` 的真实资产（上游约 1.3 GB），只留空占位目录。
-- 因此**构建可以通过、页面可以打开**，但以下资源会 404，属**预期**：
+- 仓库**不含** `image/`、`audio/`、`font/`、`extension/` 的真实资产（上游约 1.3 GB），只留空占位目录；
+  真实资源用 `npm run fetch-assets` 拉取：
+
+  | 项 | 值 |
+  |---|---|
+  | 源 | `https://github.com/Yongming06/yomi-slim-vc40/releases/download/slim-vc40/yomi-release-1.0.29-slim-test1-lite-vc40-20261206-0350.apk` |
+  | 大小 | **245,683,375 B** |
+  | sha256 | `e35feec9e3732bd8060ac84daafecce909a47b159bce9e834b79ed3e8088c63a`（不符即停，不解包） |
+  | 解出 | 只取 `assets/public/{image,audio,font,extension}/**` → `apps/core/{image,audio,font,extension}/` |
+  | 缓存 | `.cache/`（已 gitignore）：APK 只下一次，之后校验后复用；`-- --force` 只强制重解 |
+  | 依赖 | **零额外 npm 依赖**：脚本内置 ZIP 中央目录解析 + `node:zlib`，Linux/Windows 通用 |
+  | 网络 | 直连 GitHub；若在公司/校园代理后报 `UNABLE_TO_VERIFY_LEAF_SIGNATURE`，用系统证书重试：`NODE_OPTIONS=--use-system-ca npm run fetch-assets`（Node ≥ 22.15/24） |
+- **未执行 `fetch-assets` 时**仍然可以构建/启动，只是以下资源会 404（属预期）：
   - `/image/character/*.jpg`、`/image/card/*.png` 等立绘/卡图；
   - `/audio/**` 音效与语音；
   - `/font/**` 字体；
@@ -103,9 +120,11 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 ## 6. AI Studio / 容器导入提示
 
 1. 选 **Node.js** 运行时，版本 ≥ 20.19（推荐 22 或 24）。
-2. 构建命令：`npm install && npm run build`；启动命令：`npm run start`。
+2. 命令顺序：`npm install` → `npm run fetch-assets` → `npm run build` → `npm run start`（监听 `0.0.0.0:3000`）。
 3. 服务监听 **`0.0.0.0:3000`**（容器/云 IDE 需要非回环地址才能被代理访问）；`npm run dev` 同样监听 `0.0.0.0:3000`。
 4. `npm run dev` 会额外起 `127.0.0.1:8089` 的文件后端（引擎 dev 专用接口），**不要只暴露 3000 以外的端口**。
+   端口可用环境变量覆盖：`YOMI_DEV_PORT`（8081）、`YOMI_DEV_HOST`（127.0.0.1）、`YOMI_FS_PORT`（8089）、`YOMI_SIGNER_PORT`（8791）；
+   后端没起时代理会返回错误状态，但 **dev server 不会崩**。
 5. 首次 `npm install` 约 240 个包（网络正常时 1–4 分钟）。
 
 ## 7. 本次验收记录（2026-12-06）

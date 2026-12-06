@@ -90,6 +90,9 @@
 				str += `\n列号: ${column}`;
 				if (err && err.stack) str += "\n" + decodeURI(err.stack);
 				console.error(str);
+				// AI Studio / 预览窗用 iframe 承载页面：iframe 内的 alert 会被吞掉或打断宿主，
+				// 这里在子框架中只走 console.error，只有顶层页面才弹窗（工单 FETCH01）。
+				if (window.self !== window.top) return;
 				alert(str);
 			};
 			const STACK_REGEXP = /^\s*at .*(\S+:\d+|\(native\))/m;

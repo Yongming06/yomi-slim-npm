@@ -1,10 +1,27 @@
 import { defineConfig } from "vite";
 import vue from "@vitejs/plugin-vue";
 
-const port = {
-	client: 8081,
-	server: 8089,
+// 端口/监听地址允许环境变量覆盖（AI Studio / 容器里 8081 可能被占用或需 0.0.0.0）。
+// YOMI_DEV_PORT  : vite dev server 端口（默认 8081）
+// YOMI_DEV_HOST  : vite dev server 监听地址（默认 127.0.0.1）
+// YOMI_FS_PORT   : dev 文件后端端口（默认 8089）
+// YOMI_SIGNER_PORT: 签名方端口（默认 8791）
+const envPort = (name, fallback) => {
+	const raw = process.env[name];
+	if (raw === undefined || raw === "") return fallback;
+	const n = Number(raw);
+	if (!Number.isInteger(n) || n < 1 || n > 65535) {
+		throw new Error(`${name} 必须是 1-65535 的整数，收到：${JSON.stringify(raw)}`);
+	}
+	return n;
 };
+
+const port = {
+	client: envPort("YOMI_DEV_PORT", 8081),
+	server: envPort("YOMI_FS_PORT", 8089),
+	signer: envPort("YOMI_SIGNER_PORT", 8791),
+};
+const devHost = process.env.YOMI_DEV_HOST || "127.0.0.1";
 
 export default defineConfig({
 	appType: "mpa",
@@ -18,7 +35,7 @@ export default defineConfig({
 	},
 	plugins: [vue()],
 	server: {
-		host: "127.0.0.1",
+		host: devHost,
 		port: port.client,
 		// 忽略「临时目录 + 原子替换」式写入产生的中间文件。
 		// 某些编辑器/工具（如 DSH 的 write）会先在源文件旁建
@@ -43,7 +60,11 @@ export default defineConfig({
 			"/removeDir": "http://127.0.0.1:" + port.server,
 			// v7.1 S3：签名方同源代理（页面 → 8081/signer/* → 127.0.0.1:8791/*）
 			// 目的：页面与 signer 不同端口，直接 fetch 会触发 CORS 预检；走同源代理即无此问题。
-			"/signer": { target: "http://127.0.0.1:8791", rewrite: p => p.replace(/^\/signer/, ""), changeOrigin: false },
+			"/signer": {
+				target: `http://127.0.0.1:${port.signer}`,
+				rewrite: p => p.replace(/^\/signer/, ""),
+				changeOrigin: false,
+			},
 		},
 	},
 });
