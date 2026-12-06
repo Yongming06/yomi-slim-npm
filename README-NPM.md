@@ -200,6 +200,15 @@ CDP 五轮（`SHIMVERIFY-20261206`）里 `/character/*/index.js` 与 `*.ts` 的�
 | HTTP 404 去重 | **6 类**：`/preload.js` / `/favicon.ico` / `/image/background/ol_bg.jpg` / `/audio/background/music_default.mp3` / `/font/huangcao.woff2` / `/font/xingkai.woff2`（最后两个属 lite **真缺**：`fetch-assets` 只带 `motoyamaru` / `shousha` / `suits` / `xinwei` 四个字体） |
 | `/character/<name>/index.js` · `.ts` 请求 | **0 · 0**（见上：生产路径不请求） |
 
+**shim 到底给谁用**：`005a68f` 的提交说明写明「AI Studio 预览实测请求 `/character/<name>/index.js`」——
+即只有**会走 `/character/<name>/index.js` 的环境**（AI Studio 预览）才吃这 32 个 shim；
+本仓 `build:lean` + `serve` 走 `/character/<name>.js`，**不会请求 shim**。
+**A/B 反证**（同一产物、同一静态服务、冷 profile）：把 `dist/character/yomi_char_ba/index.js` 换回旧写法
+`export { default } from "../yomi_char_ba.js";` 再跑一轮，读数**完全不变**（`exportNamedDefault` 0 / `packLoadFailed` 0 /
+`console.error` 0 / `character/<name>.js` 32/32）——正好证明这两个路径在本环境里是**解耦**的：
+本环境的加载失败风险为 0，而 shim 的正确性（副作用导入非 `export { default }`）**只能在 AI Studio 预览里验证**，
+本轮标记为「**待 AI Studio 复验**」，不做「已修」声明。
+
 > 另有一条**随选将出现的** 404（4/5 轮未命中、1 轮命中）：`/image/character/xin_zhangliang.jpg`。
 > 该 id 在 `dist/character/rank.js` / `refresh.js` 里有定义，但 lite 资产集（`apps/core/image/character/`，861 个文件）里只有
 > `re_zhangliang.jpg`，**属 lite 真缺立绘**，不影响加载与对局（引擎回落到默认立绘）。
