@@ -200,6 +200,10 @@ CDP 五轮（`SHIMVERIFY-20261206`）里 `/character/*/index.js` 与 `*.ts` 的�
 | HTTP 404 去重 | **6 类**：`/preload.js` / `/favicon.ico` / `/image/background/ol_bg.jpg` / `/audio/background/music_default.mp3` / `/font/huangcao.woff2` / `/font/xingkai.woff2`（最后两个属 lite **真缺**：`fetch-assets` 只带 `motoyamaru` / `shousha` / `suits` / `xinwei` 四个字体） |
 | `/character/<name>/index.js` · `.ts` 请求 | **0 · 0**（见上：生产路径不请求） |
 
+> 另有一条**随选将出现的** 404（4/5 轮未命中、1 轮命中）：`/image/character/xin_zhangliang.jpg`。
+> 该 id 在 `dist/character/rank.js` / `refresh.js` 里有定义，但 lite 资产集（`apps/core/image/character/`，861 个文件）里只有
+> `re_zhangliang.jpg`，**属 lite 真缺立绘**，不影响加载与对局（引擎回落到默认立绘）。
+
 ## 5.5 低内存构建（4GB 容器 / 无 swap）
 
 `npm run build` 在**同一个 Node 进程**里先建 jit（tsup + terser 压 4MB service-worker），再 `execFileSync` 起 apps/core 的 vite；
