@@ -71,7 +71,7 @@ async function addCharacterIndexStubs(): Promise<void> {
         const name = ent.name.slice(0, -3);
         const dir = path.join(src, name);
         await fs.mkdir(dir, { recursive: true });
-        await fs.writeFile(path.join(dir, "index.js"), `export { default } from "../${name}.js";\n`, "utf8");
+        await fs.writeFile(path.join(dir, "index.js"), `// 副作用导入：<name>.js 是经典脚本，靠末尾 define({...}) 自注册，没有 ESM 导出\nimport "../${name}.js";\n`, "utf8");
         n++;
     }
     console.log(`[assemble] 武将包兼容 shim：${n} 个 character/<name>/index.js`);
