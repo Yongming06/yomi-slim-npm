@@ -170,6 +170,36 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
   - `lint`：slim 裁剪仓没有 `eslint.config.js`，本工程不提供 lint 脚本。
   - `packages/server`：联机服务端源码保留，但不在本构建链内（引擎构建不引用它）。
 
+### 5.4 复验：武将包 shim（`9b46554`）与 `/character/<name>/index.ts` 404 噪音
+
+`9b46554` 把 `scripts/assemble.ts:74` 生成的 32 个 `dist/character/<name>/index.js` 从
+`export { default } from "../<name>.js"` 改成**副作用导入** `import "../<name>.js"` ——
+`<name>.js` 是经典脚本、末尾 `define({...})` 自注册，**没有 ESM 导出**，旧写法会在链接期报
+`does not provide an export named 'default'`。
+
+**关于 `/character/<name>/index.ts` 404（加载器探测噪音，不影响加载）**：`noname/init/import.ts:8-10` 按构建态选路径 ——
+`import.meta.env.DEV ? `/character/${name}/index` : `/character/${name}`；`importFunction()`（同文件 `:56-60`）先试 `.js`，
+仅在**安全上下文**下失败时回落 `.ts`。⇒ dev（vite）里会先探 `/character/<name>/index.js`、再探 `.../index.ts`，
+这两次 404 只是"先试 dev 路径"的**噪音**，随后生产路径 `/character/<name>.js` 200、加载不受影响。
+**本仓 `build:lean` + `start` 的产物实测：生产构建里加载器根本不请求 `index.*`** ——
+CDP 五轮（`SHIMVERIFY-20261206`）里 `/character/*/index.js` 与 `*.ts` 的请求数均为 **0**，
+32 个包全走 `/character/<name>.js`（**32/32 = 200**）。因此探针里的 `shimAll200=false` **不代表 shim 坏了**，
+而是"生产路径不请求 shim"。
+
+**复验读数**（全新目录 clone `9b46554` → `npm install` → `npm run fetch-assets`（2503 文件 / 224.3 MB）→
+`npm run build:lean`（EXIT=0，assemble 报 32 个 shim）→ `npm run start` 3000；headless Edge 冷 profile，5 轮）：
+
+| 判据 | 读数 |
+|---|---|
+| console / exception 里的 `does not provide an export named 'default'` | **0** |
+| `武将包《…》加载失败` | **0** |
+| `console.error` / `exceptionThrown` | **0 / 0** |
+| `character/<name>.js` | **32/32 = 200**；`loadingFailed` 只有 SW 接管的 `net::ERR_ABORTED`，无资源型失败 |
+| 主菜单「启」→ 选将 | DOM 出现「选择角色」框（例：界郭图逢纪 / 亚子（礼服） / 徐盛 —— 来自 3 个不同包） |
+| 「自由选将」将池 | `.character` 节点 **418** 个（跨包：雷电将军 / 摩拉克斯 / 神曹操 / 神关羽 …） |
+| HTTP 404 去重 | **6 类**：`/preload.js` / `/favicon.ico` / `/image/background/ol_bg.jpg` / `/audio/background/music_default.mp3` / `/font/huangcao.woff2` / `/font/xingkai.woff2`（最后两个属 lite **真缺**：`fetch-assets` 只带 `motoyamaru` / `shousha` / `suits` / `xinwei` 四个字体） |
+| `/character/<name>/index.js` · `.ts` 请求 | **0 · 0**（见上：生产路径不请求） |
+
 ## 5.5 低内存构建（4GB 容器 / 无 swap）
 
 `npm run build` 在**同一个 Node 进程**里先建 jit（tsup + terser 压 4MB service-worker），再 `execFileSync` 起 apps/core 的 vite；
