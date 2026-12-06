@@ -12,6 +12,7 @@
         "dev": "tsx scripts/dev.ts",
         "fetch-assets": "node scripts/fetch-assets.mjs",
         "build": "tsx scripts/build.ts",
+        "build:lean": "node scripts/build-lean.mjs",
         "start": "node scripts/serve.mjs",
         "serve": "node scripts/serve.mjs",
         "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true});require('node:fs').rmSync('apps/core/dist',{recursive:true,force:true});require('node:fs').rmSync('packages/jit/dist',{recursive:true,force:true})\"",

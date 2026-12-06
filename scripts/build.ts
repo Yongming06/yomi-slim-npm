@@ -35,39 +35,8 @@ execFileSync(process.execPath, [tsxCli, "scripts/build.ts"], {
     stdio: "inherit",
 });
 
-step("3/4 合并产物到 dist/");
-console.log("合并打包结果");
-await fs.rm("dist", { recursive: true, force: true });
-await fs.mkdir("dist", { recursive: true });
-await fs.cp("apps/core/dist", "dist", { recursive: true });
+step("3/4 合并产物到 dist/ + postbuild-fix");
+const { assemble } = await import("./assemble.ts");
+await assemble();
 
-// 资源目录保持空占位（仓库不携带 1.3GB 资产）；构建照常通过，运行时资源 404 属预期。
-for (const dir of ["audio", "image", "extension"]) {
-    const src = path.join("apps/core", dir);
-    if (!existsSync(src)) {
-        console.warn(`[build] 跳过缺失目录 ${src}（空占位）`);
-        continue;
-    }
-    await fs.cp(src, path.join("dist", dir), { recursive: true });
-}
-if (existsSync("docs")) {
-    await fs.cp("docs", "dist/docs", { recursive: true });
-}
-if (existsSync(".nomedia")) {
-    await fs.cp(".nomedia", "dist/.nomedia");
-}
-if (existsSync("LICENSE")) {
-    await fs.cp("LICENSE", "dist/LICENSE");
-}
-if (existsSync("README.md")) {
-    await fs.cp("README.md", "dist/README.md");
-}
 
-step("4/4 构建后处理（postbuild-fix）");
-const { fixDist } = await import("./postbuild-fix.ts");
-fixDist();
-
-if (!existsSync("dist/index.html")) {
-    throw new Error("[build] dist/index.html 缺失，构建失败");
-}
-console.log("\n[build] 完成：dist/index.html 已生成");

@@ -27,6 +27,7 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 | `npm run serve` | 等同 `npm run start`（只起静态服务，不重新构建） |
 | `npm run fetch-assets` | 从 vc40 Release 下载资源包并解出 `apps/core/{image,audio,font,extension}/`（幂等；`-- --force` 强制重解） |
 | `npm run preview` | 构建 + 起服务（等价 `npm run build && npm run start`） |
+| `npm run build:lean` | **4GB / 0 swap 容器用**：jit / apps-core / 合并三步各起独立子进程（`--max-old-space-size`），子进程退出即释放内存 |
 | `npm run clean` | 删除 `dist/`、`apps/core/dist/`、`packages/jit/dist/` |
 
 环境变量（`npm run start` / `serve`）：`HOST`（默认 `0.0.0.0`）、`PORT`（默认 `3000`）、`SERVE_DIR`（默认 `dist`）。
@@ -111,16 +112,35 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 - 已知小瑕疵（**上游同款行为，不影响启动**）：`dist/index.html` 的 importmap 里 `pinyin-pro` 指向
   `/node_modules/pinyin-pro/dist/index.js`，而 Vite 实际产出的是 `dist/node_modules/pinyin-pro/dist/esm/index.js`；
   当前构建产物中**没有任何裸 `pinyin-pro` import**，所以不会被请求。若要给扩展用裸导入，请改 importmap 指向 `esm/index.mjs`。
+- **静态模式的文件后端**：`npm run start` 的 `scripts/serve.mjs` 内置同源**只读**文件后端
+  （`/checkFile` `/readFile` `/readFileAsText` `/getFileList`，从 `dist/` 读），
+  启动探测通过、控制台不再报 `文件读写函数初始化失败: IO_ERROR`；
+  `/writeFile` 等写接口只写**进程内内存覆盖层**（会话内可读回、刷新即失，不落盘），
+  删除磁盘文件返回 `501 只读模式`（明确失败，不静默）。
 - **未承接项（不是静默删功能，是明示不做）**：
   - `init:extension` 扩展脚手架：模板依赖 pnpm workspace 的 `noname` 包，npm 单包下无法成立；
     模板保留在 `scripts/extension-template/`（已去掉 `workspace:*`），源码参考仍在 `yomi-slim-src`。
   - `lint`：slim 裁剪仓没有 `eslint.config.js`，本工程不提供 lint 脚本。
   - `packages/server`：联机服务端源码保留，但不在本构建链内（引擎构建不引用它）。
 
+## 5.5 低内存构建（4GB 容器 / 无 swap）
+
+`npm run build` 在**同一个 Node 进程**里先建 jit（tsup + terser 压 4MB service-worker），再 `execFileSync` 起 apps/core 的 vite；
+AI Studio 4GB/0swap 实测两步峰值叠加会 OOM 重启。改用：
+
+```bash
+npm run build:lean
+```
+
+- 三步各自 `node --max-old-space-size=<cap> tsx ...` **独立子进程**：`jit 1536MB` → `apps/core 1536MB` → `assemble 512MB`；
+- 子进程退出后内存归还 OS，父进程只做编排（RSS 约 50–80MB），不再有「父进程扛着 jit 峰值」；
+- 任一步非 0 立即中止并打印该步耗时；产物与 `npm run build` 完全一致（同 `dist/index.html` + postbuild-fix 断言）。
+
 ## 6. AI Studio / 容器导入提示
 
 1. 选 **Node.js** 运行时，版本 ≥ 20.19（推荐 22 或 24）。
-2. 命令顺序：`npm install` → `npm run fetch-assets` → `npm run build` → `npm run start`（监听 `0.0.0.0:3000`）。
+2. 命令顺序：`npm install` → `npm run fetch-assets` → `npm run build`（4GB 容器用 `npm run build:lean`）→ `npm run start`。
+   启动建议显式给 `HOST=0.0.0.0 PORT=3000`（容器里默认 `PORT=8080` 常被 nginx 占用）。
 3. 服务监听 **`0.0.0.0:3000`**（容器/云 IDE 需要非回环地址才能被代理访问）；`npm run dev` 同样监听 `0.0.0.0:3000`。
 4. `npm run dev` 会额外起 `127.0.0.1:8089` 的文件后端（引擎 dev 专用接口），**不要只暴露 3000 以外的端口**。
    端口可用环境变量覆盖：`YOMI_DEV_PORT`（8081）、`YOMI_DEV_HOST`（127.0.0.1）、`YOMI_FS_PORT`（8089）、`YOMI_SIGNER_PORT`（8791）；
