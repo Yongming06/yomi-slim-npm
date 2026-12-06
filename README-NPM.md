@@ -15,7 +15,7 @@
 ```bash
 npm install --no-audit --no-fund   # 安装依赖（约 240 个包）
 npm run fetch-assets               # 拉取卡图/立绘/音效/字体（245 MB，见 §5；可选但推荐）
-npm run build                      # 构建到 dist/（产出 dist/index.html）
+npm run build                      # 构建到 dist/（默认 lean：三步独立子进程；全量用 npm run build:full）
 npm run start                      # 静态服务：http://0.0.0.0:3000/
 ```
 
@@ -26,8 +26,9 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 | `npm run dev` | Vite dev server（`0.0.0.0:3000`）+ 文件后端（`127.0.0.1:8089`，`/readFile` `/writeFile` 等 dev 接口） |
 | `npm run serve` | 等同 `npm run start`（只起静态服务，不重新构建） |
 | `npm run fetch-assets` | 从 vc40 Release 下载资源包并解出 `apps/core/{image,audio,font,extension,theme}/`（幂等；`-- --force` 强制重解） |
-| `npm run preview` | 构建 + 起服务（等价 `npm run build && npm run start`） |
-| `npm run build:lean` | **4GB / 0 swap 容器用**：jit / apps-core / 合并三步各起独立子进程（`--max-old-space-size`），子进程退出即释放内存 |
+| `npm run preview` | 构建 + 起服务（等价 `npm run build:lean && npm run start`；AI Studio 预览即用此命令） |
+| `npm run build:lean` | **4GB / 0 swap 容器用**：jit / apps-core / 合并三步各起独立子进程（`--max-old-space-size`），子进程退出即释放内存（= 默认 `npm run build`） |
+| `npm run build:full` | 全量构建：jit / apps-core / 合并**同一 Node 进程**顺序执行，内存峰值叠加（4GB 容器易 OOM，用默认 `npm run build`） |
 | `npm run clean` | 删除 `dist/`、`apps/core/dist/`、`packages/jit/dist/` |
 
 环境变量（`npm run start` / `serve`）：`HOST`（默认 `0.0.0.0`）、`PORT`（默认 `3000`）、`SERVE_DIR`（默认 `dist`）。
@@ -215,27 +216,33 @@ CDP 五轮（`SHIMVERIFY-20261206`）里 `/character/*/index.js` 与 `*.ts` 的�
 
 ## 5.5 低内存构建（4GB 容器 / 无 swap）
 
-`npm run build` 在**同一个 Node 进程**里先建 jit（tsup + terser 压 4MB service-worker），再 `execFileSync` 起 apps/core 的 vite；
-AI Studio 4GB/0swap 实测两步峰值叠加会 OOM 重启。改用：
+`npm run build:full` 在**同一个 Node 进程**里先建 jit（tsup + terser 压 4MB service-worker），再 `execFileSync` 起 apps/core 的 vite；
+AI Studio 4GB/0swap 实测两步峰值叠加会 OOM 重启。**自 2026-12-07 起 `npm run build` 默认就是 lean（内部即本命令）**，全量构建保留为 `npm run build:full`：
 
 ```bash
-npm run build:lean
+npm run build          # = build:lean（默认）
+npm run build:lean     # 显式写法，二者等价
 ```
 
 - 三步各自 `node --max-old-space-size=<cap> tsx ...` **独立子进程**：`jit 1536MB` → `apps/core 1536MB` → `assemble 512MB`；
 - 子进程退出后内存归还 OS，父进程只做编排（RSS 约 50–80MB），不再有「父进程扛着 jit 峰值」；
-- 任一步非 0 立即中止并打印该步耗时；产物与 `npm run build` 完全一致（同 `dist/index.html` + postbuild-fix 断言）。
+- 任一步非 0 立即中止并打印该步耗时；产物与 `npm run build:full` 完全一致（同 `dist/index.html` + postbuild-fix 断言）。
 
 ## 6. AI Studio / 容器导入提示
 
 1. 选 **Node.js** 运行时，版本 ≥ 20.19（推荐 22 或 24）。
-2. 命令顺序：`npm install` → `npm run fetch-assets` → `npm run build`（4GB 容器用 `npm run build:lean`）→ `npm run start`。
-   启动建议显式给 `HOST=0.0.0.0 PORT=3000`（容器里默认 `PORT=8080` 常被 nginx 占用）。
-3. 服务监听 **`0.0.0.0:3000`**（容器/云 IDE 需要非回环地址才能被代理访问）；`npm run dev` 同样监听 `0.0.0.0:3000`。
-4. `npm run dev` 会额外起 `127.0.0.1:8089` 的文件后端（引擎 dev 专用接口），**不要只暴露 3000 以外的端口**。
+2. **AI Studio 预览用 `npm run preview`**（= `npm run build:lean` + `npm run start`）：一条命令完成构建并起服务。
+   已经构建过（`dist/index.html` 存在）时，直接 `npm run start` 即可，不必重复构建。
+3. **容器重置后**（`node_modules` / `dist` / 下载的资源全丢）必须按序重跑：
+   `npm install` → `npm run fetch-assets` → `npm run preview`（或 `npm run build:lean` + `npm run start`）。
+4. **`build` 默认 lean**：`npm run build` 等价 `npm run build:lean`（三步独立子进程）；全量单进程构建保留为 `npm run build:full`。
+   4GB / 0 swap 容器请**不要**用 `build:full`，会 OOM 重启 —— 低内存口径见 §5.5。
+5. 启动建议显式给 `HOST=0.0.0.0 PORT=3000`（容器里默认 `PORT=8080` 常被 nginx 占用）。
+6. 服务监听 **`0.0.0.0:3000`**（容器/云 IDE 需要非回环地址才能被代理访问）；`npm run dev` 同样监听 `0.0.0.0:3000`。
+7. `npm run dev` 会额外起 `127.0.0.1:8089` 的文件后端（引擎 dev 专用接口），**不要只暴露 3000 以外的端口**。
    端口可用环境变量覆盖：`YOMI_DEV_PORT`（8081）、`YOMI_DEV_HOST`（127.0.0.1）、`YOMI_FS_PORT`（8089）、`YOMI_SIGNER_PORT`（8791）；
    后端没起时代理会返回错误状态，但 **dev server 不会崩**。
-5. 首次 `npm install` 约 240 个包（网络正常时 1–4 分钟）。
+8. 首次 `npm install` 约 240 个包（网络正常时 1–4 分钟）。
 
 ## 7. 本次验收记录（2026-12-06）
 
@@ -249,3 +256,16 @@ npm run build:lean
 | 探活 | `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3000/` | `200`（`/noname/entry.js`、`/game/game.js` 同为 200） |
 
 仓库自身（不含 `node_modules`、`dist`）：**846 个文件 / 30 MB**，无密钥、无 `workspace:` 引用、无锁文件。
+
+### 7.1 默认构建切 lean（2026-12-07 · PREVIEW01）
+
+`build` 改指 `scripts/build-lean.mjs`（全量入口保留为 `build:full`）、`preview` 改走 `build:lean` 之后，在同一克隆（HEAD `307948c`，工作区外目录 `D:\Documents\_npmwork-20261207`）复验：
+
+| 步骤 | 命令 | 结果 |
+|---|---|---|
+| 安装 | `npm install --no-audit --no-fund` | EXIT=0（node v24.21.0 / npm 11.19.0） |
+| 构建 | `npm run build:lean` | EXIT=0；`dist/` 1,162 个文件 / 62 MB，含 `dist/index.html`；`[postbuild-fix] .bak 清理 0 个 / 裸名 src 修复 4 处 / 断言通过` |
+| 启动 | `HOST=0.0.0.0 PORT=3000 npm run start` | `[serve] ... http://0.0.0.0:3000/`（root 指向 `dist/`） |
+| 探活 | `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3000/` | **200**（`/noname/entry.js`、`/game/game.js` 同为 200） |
+
+命令解析（`node -e` 实读 `package.json`）：`build` = `build:lean` = `node scripts/build-lean.mjs`；`build:full` = `tsx scripts/build.ts`；`preview` = `npm run build:lean && npm run start`；`dev` 未改（`tsx scripts/dev.ts`，仍走 Vite）。
