@@ -40,3 +40,5 @@ app.html
 Home
 noname.ico
 # localStorage.json
+# 单包 npm 工程：资源目录留空占位（构建脚本会复制该目录到 dist/extension）
+!extension/.gitkeep
