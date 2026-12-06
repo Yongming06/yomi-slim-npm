@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * fetch-assets：从 vc40 slim Release 拉取资源包（APK），解出
- *   assets/public/{image,audio,font,extension}/**  →  apps/core/{image,audio,font,extension}/
+ *   assets/public/{image,audio,font,extension,theme}/**  →  apps/core/{image,audio,font,extension,theme}/
  *
  * 设计要点（对应工单 ORD-20261206-1625-NPMSINGLE-FETCH01）：
  * 1. 零额外 npm 依赖：手写 ZIP 中央目录解析 + node:zlib 解压（Linux/Windows、Node >= 20 通用）；
@@ -10,7 +10,9 @@
  *    但打包工具实际写的是 UTF-8 字节 ⇒ 直接按 UTF-8 解码即可还原中文名
  *    （等价于 Python 的 name.encode("cp437").decode("utf-8")）。解码出替换符时才回退 latin1；
  * 4. 幂等：.cache/assets-manifest.json 记录 sha 与计数；命中且目录非空则跳过，--force 强制重解；
- * 5. 资源不进 git：只写 apps/core/{image,audio,font,extension}/，这些目录的忽略规则在 apps/core/.gitignore。
+ * 5. 资源不进 git：只写 apps/core/{image,audio,font,extension,theme}/。前四棵在 apps/core/.gitignore 里被忽略；
+ *    theme 例外——它已经以 104 个文件完整入库（与 APK 内 assets/public/theme/** 逐字节一致），
+ *    解包只是同一份字节的原位覆盖，故不写忽略规则（写忽略反而会掩盖未来新增文件）。
  *
  * 用法：
  *   node scripts/fetch-assets.mjs            # 缺什么补什么（已就绪则跳过）
@@ -35,8 +37,8 @@ const APK_NAME = "yomi-release-1.0.29-slim-test1-lite-vc40-20261206-0350.apk";
 const EXPECT_SIZE = 245683375;
 const EXPECT_SHA256 = "e35feec9e3732bd8060ac84daafecce909a47b159bce9e834b79ed3e8088c63a";
 
-/** 只解这四个子树 */
-const TOP_DIRS = ["image", "audio", "font", "extension"];
+/** 只解这些子树（theme 已在 git 里，解包是逐字节相同的原位刷新） */
+const TOP_DIRS = ["image", "audio", "font", "extension", "theme"];
 const PUBLIC_PREFIX = "assets/public/";
 
 const argv = process.argv.slice(2);
@@ -181,7 +183,7 @@ function decodeName(rawName, flags) {
     return rawName.toString("latin1"); // 兜底：非 UTF-8 的 8bit 名
 }
 
-/** 只保留 assets/public/{image,audio,font,extension}/**；返回 {top, rel} 或 null */
+/** 只保留 assets/public/{image,audio,font,extension,theme}/**；返回 {top, rel} 或 null */
 function pickEntry(name) {
     if (!name.startsWith(PUBLIC_PREFIX)) return null;
     const rest = name.slice(PUBLIC_PREFIX.length);
@@ -316,7 +318,7 @@ async function main() {
         log(`校验通过（${EXPECT_SIZE} B，sha256 ${EXPECT_SHA256.slice(0, 12)}…）`);
     }
 
-    log("开始解包（只取 assets/public/{image,audio,font,extension}/**）…");
+    log(`开始解包（只取 assets/public/{${TOP_DIRS.join(",")}}/**）…`);
     const { counts, bytes, total, skipped } = await extract(apkPath);
     const mb = n => `${(n / 1024 / 1024).toFixed(1)} MB`;
     log("解包完成：");

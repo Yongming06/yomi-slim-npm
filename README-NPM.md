@@ -25,7 +25,7 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 |---|---|
 | `npm run dev` | Vite dev server（`0.0.0.0:3000`）+ 文件后端（`127.0.0.1:8089`，`/readFile` `/writeFile` 等 dev 接口） |
 | `npm run serve` | 等同 `npm run start`（只起静态服务，不重新构建） |
-| `npm run fetch-assets` | 从 vc40 Release 下载资源包并解出 `apps/core/{image,audio,font,extension}/`（幂等；`-- --force` 强制重解） |
+| `npm run fetch-assets` | 从 vc40 Release 下载资源包并解出 `apps/core/{image,audio,font,extension,theme}/`（幂等；`-- --force` 强制重解） |
 | `npm run preview` | 构建 + 起服务（等价 `npm run build && npm run start`） |
 | `npm run build:lean` | **4GB / 0 swap 容器用**：jit / apps-core / 合并三步各起独立子进程（`--max-old-space-size`），子进程退出即释放内存 |
 | `npm run clean` | 删除 `dist/`、`apps/core/dist/`、`packages/jit/dist/` |
@@ -41,7 +41,8 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 ├── apps/core/              # 引擎本体（原 pnpm workspace 的 noname 包）
 │   ├── index.html / noname.js / vite.config.ts
 │   ├── scripts/build.ts    # 引擎 vite 构建（已去掉 @noname/jit 包名依赖）
-│   ├── noname/ character/ card/ mode/ layout/ theme/ game/ typings/
+│   ├── noname/ character/ card/ mode/ layout/ game/ typings/
+│   ├── theme/              # 主题皮肤（104 个文件，**已入库**；fetch-assets 会原位刷新同一份字节）
 │   └── image|audio|font|extension/   # 空占位（.gitkeep）
 ├── packages/
 │   ├── jit/                # Vite 插件（src 为源码，构建时先用 tsup 编到 packages/jit/dist）
@@ -93,6 +94,7 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
 ## 5. 裁剪说明与已知 404
 
 - 仓库**不含** `image/`、`audio/`、`font/`、`extension/` 的真实资产（上游约 1.3 GB），只留空占位目录；
+  `theme/` 例外：它只有 ~1 MB，已完整入库（104 文件），`fetch-assets` 也覆盖它（原位刷新，字节不变）；
   真实资源用 `npm run fetch-assets` 拉取：
 
   | 项 | 值 |
@@ -100,7 +102,7 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
   | 源 | `https://github.com/Yongming06/yomi-slim-vc40/releases/download/slim-vc40/yomi-release-1.0.29-slim-test1-lite-vc40-20261206-0350.apk` |
   | 大小 | **245,683,375 B** |
   | sha256 | `e35feec9e3732bd8060ac84daafecce909a47b159bce9e834b79ed3e8088c63a`（不符即停，不解包） |
-  | 解出 | 只取 `assets/public/{image,audio,font,extension}/**` → `apps/core/{image,audio,font,extension}/` |
+  | 解出 | 只取 `assets/public/{image,audio,font,extension,theme}/**` → `apps/core/{image,audio,font,extension,theme}/` |
   | 缓存 | `.cache/`（已 gitignore）：APK 只下一次，之后校验后复用；`-- --force` 只强制重解 |
   | 依赖 | **零额外 npm 依赖**：脚本内置 ZIP 中央目录解析 + `node:zlib`，Linux/Windows 通用 |
   | 网络 | 直连 GitHub；若在公司/校园代理后报 `UNABLE_TO_VERIFY_LEAF_SIGNATURE`，用系统证书重试：`NODE_OPTIONS=--use-system-ca npm run fetch-assets`（Node ≥ 22.15/24） |
@@ -109,6 +111,8 @@ npm run start                      # 静态服务：http://0.0.0.0:3000/
   - `/audio/**` 音效与语音；
   - `/font/**` 字体；
   - `/extension/**` 扩展内容。
+
+   `theme/**` 不受影响：它在仓库里，未执行 `fetch-assets` 也有样式。
 - 已知小瑕疵（**上游同款行为，不影响启动**）：`dist/index.html` 的 importmap 里 `pinyin-pro` 指向
   `/node_modules/pinyin-pro/dist/index.js`，而 Vite 实际产出的是 `dist/node_modules/pinyin-pro/dist/esm/index.js`；
   当前构建产物中**没有任何裸 `pinyin-pro` import**，所以不会被请求。若要给扩展用裸导入，请改 importmap 指向 `esm/index.mjs`。

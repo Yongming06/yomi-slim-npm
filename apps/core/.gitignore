@@ -52,3 +52,6 @@ font/*
 !font/.gitkeep
 extension/*
 !extension/.gitkeep
+
+# theme 由 fetch-assets 一并覆盖，但它**已经完整入库**（104 文件 / ~1 MB，与 APK 内 assets/public/theme/** 逐字节一致），
+# 所以这里故意不写 theme/*：忽略规则对已跟踪文件无效，还会掩盖未来新增的 theme 文件。
