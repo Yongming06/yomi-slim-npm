@@ -1,0 +1,1177 @@
+[G:0a32d753]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-sbxueyi:0<-trigger:0<-arrangeTrigger:0<-useCardToTargeted:0<-useCard:10<-chooseToUse:4<-phaseUse:3
+[G:0a32d753] 第 13/16 局：✅ over 用时 27s 新增报错行 0 存活 3 武将：妮露 / 郭图逢纪 / 谋袁绍
+[G:0a32d753]   [续跑] 页面重载后接着跑 done=13/16 guid=0a32d7530799
+[G:0a32d753]   [批次] total=16 done=13 guid=0a32d7530799 本页 2026-11-23T14:47:33.716Z
+[G:0a32d753]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_azusa_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0a32d753]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0a32d753]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0a32d753] 第 14/16 局：✅ over 用时 20s 新增报错行 0 存活 6 武将：优香（体操） / 爱丽丝 / 妮露（制服） / 徐盛 / 星野（临战）攻击 / 荀彧
+[G:0a32d753]   [续跑] 页面重载后接着跑 done=14/16 guid=0a32d7530799
+[G:0a32d753]   [批次] total=16 done=14 guid=0a32d7530799 本页 2026-11-23T14:47:55.098Z
+[G:0a32d753]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice_maid"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0a32d753]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0a32d753]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0a32d753] 第 15/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：优香（体操） / 爱丽丝（临战） / 优香 / 雷电将军 / 爱丽丝（女仆） / 星野（泳装） / 孟获
+[G:0a32d753]   [续跑] 页面重载后接着跑 done=15/16 guid=0a32d7530799
+[G:0a32d753]   [批次] total=16 done=15 guid=0a32d7530799 本页 2026-11-23T14:48:01.506Z
+[G:0a32d753]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_key"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0a32d753]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0a32d753]   [进局] 存活=8 auto=true 事件=gain:4<-gainPlayerCard:4<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:0a32d753]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0a32d753]     ⚠ 【长停留】事件链已 60s 未变：gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0a32d753]     · 心跳 61s 存活=3 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0a32d753]     · 心跳 91s 存活=3 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0a32d753]     · 心跳 121s 存活=2 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_biekan:0<-trigger:0<-arrangeTrigger:0<-damage:2<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:0a32d753] 第 16/16 局：✅ over 用时 152s 新增报错行 0 存活 1 武将：妮露（邦尼）
+[G:0a32d753] ===== AUTO MATCH FINISHED 2026-11-23T14:50:36.676Z done 16/16 guid=0a32d7530799 =====（已恢复速度设置）
+
+[G:58147050] ===== AUTO MATCH START 2026-11-23T14:52:09.368Z target 16 matches guid=581470502c5d =====
+[G:58147050]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:58147050]   [环境] characterPack 全部键=
+[G:58147050]   [批次] total=16 done=0 guid=581470502c5d 本页 2026-11-23T14:52:09.428Z
+[G:58147050]   [启动] 点击模式：身份 @ 2026-11-23T14:52:15.482Z
+[G:58147050]   [续跑] 页面重载后接着跑 done=0/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=0 guid=581470502c5d 本页 2026-11-23T14:52:16.794Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0<-phase:1<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 1/16 局：✅ over 用时 14s 新增报错行 0 存活 2 武将：优香（体操） / 谋曹操
+[G:58147050]   [续跑] 页面重载后接着跑 done=1/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=1 guid=581470502c5d 本页 2026-11-23T14:52:32.190Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 2/16 局：✅ over 用时 21s 新增报错行 0 存活 7 武将：优香（体操） / 妮露（邦尼） / 优香 / 爱丽丝（女仆） / 神诸葛亮 / 大乔 / 界张嶷
+[G:58147050]   [续跑] 页面重载后接着跑 done=2/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=2 guid=581470502c5d 本页 2026-11-23T14:52:55.543Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 3/16 局：✅ over 用时 2s 新增报错行 0 存活 7 武将：优香（体操） / 未花 / 妮露 / 莉音（临战） / 朱治 / 界孙休 / 凯伊
+[G:58147050]   [续跑] 页面重载后接着跑 done=3/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=3 guid=581470502c5d 本页 2026-11-23T14:52:58.911Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=rexingxue:0<-trigger:0<-arrangeTrigger:0<-phaseJieshu:0<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 4/16 局：✅ over 用时 8s 新增报错行 0 存活 6 武将：优香（体操） / 未花（泳装） / 爱丽丝（临战） / 优香（睡衣） / 界祝融 / 谋郭淮
+[G:58147050]   [续跑] 页面重载后接着跑 done=4/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=4 guid=581470502c5d 本页 2026-11-23T14:53:08.268Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:58147050] 第 5/16 局：✅ over 用时 20s 新增报错行 0 存活 1 武将：花子（泳装）
+[G:58147050]   [续跑] 页面重载后接着跑 done=5/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=5 guid=581470502c5d 本页 2026-11-23T14:53:29.673Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=gain:4<-gainPlayerCard:4<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:58147050] 第 6/16 局：✅ over 用时 29s 新增报错行 0 存活 3 武将：妮露（邦尼） / 界徐盛 / 界甄宓
+[G:58147050]   [续跑] 页面重载后接着跑 done=6/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=6 guid=581470502c5d 本页 2026-11-23T14:54:00.075Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 7/16 局：✅ over 用时 54s 新增报错行 0 存活 1 武将：优香（体操）
+[G:58147050]   [续跑] 页面重载后接着跑 done=7/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=7 guid=581470502c5d 本页 2026-11-23T14:54:56.539Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_key"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 8/16 局：✅ over 用时 9s 新增报错行 0 存活 7 武将：优香（体操） / 花子 / 爱丽丝（临战） / 优香（睡衣） / 谋张飞 / 界魏延 / 花子（泳装）
+[G:58147050]   [续跑] 页面重载后接着跑 done=8/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=8 guid=581470502c5d 本页 2026-11-23T14:55:07.909Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_mika_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=chooseButton:0<-chooseButtonOL:0<-reguhuo_guess:0<-trigger:0<-arrangeTrigger:0<-useCard:0<-_wuxie:9<-trigger:0<-arrangeTrigger:0
+[G:58147050] 第 9/16 局：✅ over 用时 15s 新增报错行 0 存活 1 武将：谋袁绍
+[G:58147050]   [续跑] 页面重载后接着跑 done=9/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=9 guid=581470502c5d 本页 2026-11-23T14:55:25.345Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=useCard:8<-yomi_respond_use:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 10/16 局：✅ over 用时 8s 新增报错行 0 存活 7 武将：优香（体操） / 未花（泳装） / 凯伊 / 未花 / 张松 / 谋张飞 / 界于吉
+[G:58147050]   [续跑] 页面重载后接着跑 done=10/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=10 guid=581470502c5d 本页 2026-11-23T14:55:34.775Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+150ms hero_src=localStorage continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 11/16 局：✅ over 用时 12s 新增报错行 0 存活 6 武将：爱丽丝（临战） / 爱丽丝（女仆） / 谋孙策 / 步练师 / 程普 / 孙资刘放
+[G:58147050]   [续跑] 页面重载后接着跑 done=11/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=11 guid=581470502c5d 本页 2026-11-23T14:55:49.148Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=chooseToCompare:8<-qiaoshui:0<-trigger:0<-arrangeTrigger:0<-phaseUse:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 12/16 局：✅ over 用时 8s 新增报错行 0 存活 6 武将：优香（体操） / 梓（泳装） / 妮露（制服） / 爱丽丝 / 界夏侯氏 / 雷电将军
+[G:58147050]   [续跑] 页面重载后接着跑 done=12/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=12 guid=581470502c5d 本页 2026-11-23T14:55:58.572Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 13/16 局：✅ over 用时 24s 新增报错行 0 存活 3 武将：伏寿 / 日奈（泳装） / 星野（临战）攻击
+[G:58147050]   [续跑] 页面重载后接着跑 done=13/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=13 guid=581470502c5d 本页 2026-11-23T14:56:24.974Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=useSkill:4<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 14/16 局：✅ over 用时 26s 新增报错行 0 存活 5 武将：优香（体操） / 妮露 / 梓（泳装） / 凌统 / 界小乔
+[G:58147050]   [续跑] 页面重载后接着跑 done=14/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=14 guid=581470502c5d 本页 2026-11-23T14:56:52.414Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     · 心跳 30s 存活=2 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     ⚠ 【长停留】事件链已 60s 未变：phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 15/16 局：✅ over 用时 33s 新增报错行 0 存活 1 武将：界曹操
+[G:58147050]   [续跑] 页面重载后接着跑 done=15/16 guid=581470502c5d
+[G:58147050]   [批次] total=16 done=15 guid=581470502c5d 本页 2026-11-23T14:57:27.803Z
+[G:58147050]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_mika_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:58147050]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:58147050]   [进局] 存活=8 auto=true 事件=rexingxue:0<-trigger:0<-arrangeTrigger:0<-phaseJieshu:0<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     · 心跳 61s 存活=3 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     · 心跳 91s 存活=3 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-yomi_suoruisendadi_chui_skill:0<-trigger:0<-arrangeTrigger:0<-phase:11<-phaseLoop:0<-game:7<-?:?
+[G:58147050]     · 心跳 122s 存活=3 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:58147050] 第 16/16 局：✅ over 用时 141s 新增报错行 0 存活 2 武将：优香（体操） / 妮露（邦尼）
+[G:58147050] ===== AUTO MATCH FINISHED 2026-11-23T14:59:52.141Z done 16/16 guid=581470502c5d =====（已恢复速度设置）
+
+[G:0204889d] ===== AUTO MATCH START 2026-11-23T15:03:36.450Z target 16 matches guid=0204889d4d65 =====
+[G:0204889d]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:0204889d]   [环境] characterPack 全部键=
+[G:0204889d]   [批次] total=16 done=0 guid=0204889d4d65 本页 2026-11-23T15:03:36.516Z
+[G:0204889d]   [启动] 点击模式：身份 @ 2026-11-23T15:03:42.590Z
+[G:0204889d]   [续跑] 页面重载后接着跑 done=0/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=0 guid=0204889d4d65 本页 2026-11-23T15:03:43.902Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0<-phase:1<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 1/16 局：✅ over 用时 14s 新增报错行 0 存活 5 武将：优香（体操） / 优香（睡衣） / 爱丽丝 / 若藻（泳装） / 界曹仁
+[G:0204889d]   [续跑] 页面重载后接着跑 done=1/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=1 guid=0204889d4d65 本页 2026-11-23T15:03:59.298Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_bunny"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 2/16 局：✅ over 用时 8s 新增报错行 0 存活 7 武将：优香（体操） / 优香 / 爱丽丝（临战） / 妮露（制服） / 颜良文丑 / 孙亮 / 界贾诩
+[G:0204889d]   [续跑] 页面重载后接着跑 done=2/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=2 guid=0204889d4d65 本页 2026-11-23T15:04:08.670Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 3/16 局：✅ over 用时 15s 新增报错行 0 存活 6 武将：优香（体操） / 爱丽丝（女仆） / 凯伊 / 刘表 / 庞统 / 莉音（临战）
+[G:0204889d]   [续跑] 页面重载后接着跑 done=3/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=3 guid=0204889d4d65 本页 2026-11-23T15:04:26.020Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 4/16 局：✅ over 用时 41s 新增报错行 0 存活 6 武将：优香（体操） / 未花（泳装） / 谋诸葛亮 / 孙亮 / 孟获 / 蒯良蒯越
+[G:0204889d]   [续跑] 页面重载后接着跑 done=4/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=4 guid=0204889d4d65 本页 2026-11-23T15:05:08.459Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 5/16 局：✅ over 用时 17s 新增报错行 0 存活 2 武将：优香（体操） / 花子（泳装）
+[G:0204889d]   [续跑] 页面重载后接着跑 done=5/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=5 guid=0204889d4d65 本页 2026-11-23T15:05:26.905Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-lose_yomi_shijiezhishu_nenzhi:0<-lose:2<-discard:0<-useSkill:0<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:0204889d] 第 6/16 局：✅ over 用时 53s 新增报错行 0 存活 3 武将：优香（体操） / 花子 / 界马忠
+[G:0204889d]   [续跑] 页面重载后接着跑 done=6/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=6 guid=0204889d4d65 本页 2026-11-23T15:06:21.350Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 7/16 局：✅ over 用时 18s 新增报错行 0 存活 6 武将：优香（体操） / 未花（泳装） / 妮露 / 诸葛亮 / 邓艾 / 白子
+[G:0204889d]   [下一局] 开局 mode=identity hero=优香（体操） 武将库=37
+[G:0204889d]   [续跑] 页面重载后接着跑 done=7/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=7 guid=0204889d4d65 本页 2026-11-23T15:06:42.883Z
+[G:0204889d]   [选将·续跑重臂] 已就绪 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_gym"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 8/16 局：✅ over 用时 14s 新增报错行 0 存活 2 武将：优香（体操） / 爱丽丝（女仆）
+[G:0204889d]   [续跑] 页面重载后接着跑 done=8/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=8 guid=0204889d4d65 本页 2026-11-23T15:06:59.350Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d]     · 心跳 30s 存活=8 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d]     · 心跳 61s 存活=5 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 9/16 局：✅ over 用时 82s 新增报错行 0 存活 1 武将：谋张郃
+[G:0204889d]   [续跑] 页面重载后接着跑 done=9/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=9 guid=0204889d4d65 本页 2026-11-23T15:08:22.733Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d]     · 心跳 31s 存活=5 auto=true over=false imchoosing=false 事件=judge:0<-yomi_shenxingtaibao_zhima_skill:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:0204889d]     · 心跳 61s 存活=5 auto=true over=false imchoosing=false 事件=judge:0<-yomi_shenxingtaibao_zhima_skill:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-yomi_ba_xinxing:0<-useSkill:2<-chooseToUse:4
+[G:0204889d] 第 10/16 局：✅ over 用时 73s 新增报错行 0 存活 4 武将：优香（体操） / 优香（睡衣） / 太史慈 / 界朱治
+[G:0204889d]   [续跑] 页面重载后接着跑 done=10/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=10 guid=0204889d4d65 本页 2026-11-23T15:09:38.130Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 11/16 局：✅ over 用时 33s 新增报错行 0 存活 2 武将：优香（体操） / 花子（泳装）
+[G:0204889d]   [续跑] 页面重载后接着跑 done=11/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=11 guid=0204889d4d65 本页 2026-11-23T15:10:13.587Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 12/16 局：✅ over 用时 3s 新增报错行 0 存活 7 武将：优香（睡衣） / 爱丽丝 / 妮露（制服） / 郝昭 / 界马忠 / 界陆逊 / 韩浩史涣
+[G:0204889d]   [续跑] 页面重载后接着跑 done=12/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=12 guid=0204889d4d65 本页 2026-11-23T15:10:18.971Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 13/16 局：✅ over 用时 26s 新增报错行 0 存活 5 武将：优香（体操） / 花子 / 优香 / 界大乔 / 李儒
+[G:0204889d]   [续跑] 页面重载后接着跑 done=13/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=13 guid=0204889d4d65 本页 2026-11-23T15:10:46.362Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:0204889d] 第 14/16 局：✅ over 用时 8s 新增报错行 0 存活 2 武将：花子（泳装） / 爱丽丝
+[G:0204889d]   [续跑] 页面重载后接着跑 done=14/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=14 guid=0204889d4d65 本页 2026-11-23T15:10:55.773Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=chooseBool:0<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-recast:0<-_recasting:0<-useSkill:2<-chooseToUse:4
+[G:0204889d] 第 15/16 局：✅ over 用时 21s 新增报错行 0 存活 4 武将：未花 / 妮露（邦尼） / 妮露 / 谋张郃
+[G:0204889d]   [续跑] 页面重载后接着跑 done=15/16 guid=0204889d4d65
+[G:0204889d]   [批次] total=16 done=15 guid=0204889d4d65 本页 2026-11-23T15:11:19.184Z
+[G:0204889d]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:0204889d]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:0204889d]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:0204889d] 第 16/16 局：✅ over 用时 9s 新增报错行 0 存活 7 武将：优香（体操） / 梓（泳装） / 莉音（临战） / 妮露（邦尼） / 优香（睡衣） / 界马忠 / 莉音
+[G:0204889d] ===== AUTO MATCH FINISHED 2026-11-23T15:11:31.477Z done 16/16 guid=0204889d4d65 =====（已恢复速度设置）
+
+[G:bbbb535e] ===== AUTO MATCH START 2026-11-23T15:13:05.838Z target 16 matches guid=bbbb535e4518 =====
+[G:bbbb535e]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:bbbb535e]   [环境] characterPack 全部键=
+[G:bbbb535e]   [批次] total=16 done=0 guid=bbbb535e4518 本页 2026-11-23T15:13:05.893Z
+[G:bbbb535e]   [启动] 点击模式：身份 @ 2026-11-23T15:13:11.956Z
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 1/16 局：✅ over 用时 14s 新增报错行 0 存活 4 武将：凯伊 / 花子（泳装） / 陆抗 / 界钟会
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=1/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=1 guid=bbbb535e4518 本页 2026-11-23T15:13:27.235Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 30s 存活=4 auto=true over=false imchoosing=false 事件=phaseJudge:1<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 60s 存活=3 auto=true over=false imchoosing=false 事件=showCards:0<-huogong:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 90s 存活=3 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 121s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 151s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     ⚠ 【长停留】事件链已 60s 未变：phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 181s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     ⚠ 【长停留】事件链已 90s 未变：phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 2/16 局：✅ over 用时 211s 新增报错行 0 存活 2 武将：优香（体操） / 刘备
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=2/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=2 guid=bbbb535e4518 本页 2026-11-23T15:17:00.657Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=lose:5<-discard:0<-chooseToDiscard:4<-huogong:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:bbbb535e] 第 3/16 局：✅ over 用时 53s 新增报错行 0 存活 4 武将：优香（体操） / 妮露 / 刘禅 / 司马懿
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=3/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=3 guid=bbbb535e4518 本页 2026-11-23T15:17:56.059Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-rezhiheng:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:bbbb535e]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_biekan:0<-trigger:0<-arrangeTrigger:0<-damage:2<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:bbbb535e] 第 4/16 局：✅ over 用时 41s 新增报错行 0 存活 2 武将：妮露（邦尼） / 界袁绍
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=4/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=4 guid=bbbb535e4518 本页 2026-11-23T15:18:38.463Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-gainPlayerCard:4<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:bbbb535e] 第 5/16 局：✅ over 用时 20s 新增报错行 0 存活 7 武将：优香（体操） / 未花（泳装） / 凯伊 / 界郭图逢纪 / 谋庞统 / 界马谡 / 界孙登
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=5/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=5 guid=bbbb535e4518 本页 2026-11-23T15:18:59.829Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 6/16 局：✅ over 用时 9s 新增报错行 0 存活 6 武将：优香（体操） / 妮露（邦尼） / 妮露（制服） / 梓（泳装） / 谋小乔 / 优香（睡衣）
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=6/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=6 guid=bbbb535e4518 本页 2026-11-23T15:19:11.282Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+150ms hero_src=localStorage continue_name_before=["yomi_ba_alice_maid"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 7/16 局：✅ over 用时 6s 新增报错行 0 存活 7 武将：优香（体操） / 爱丽丝（临战） / 优香 / 花子 / 界庞德 / 爱丽丝（临战） / 界袁绍
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=7/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=7 guid=bbbb535e4518 本页 2026-11-23T15:19:19.739Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=useCard:16<-yomi_respond_use:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 8/16 局：✅ over 用时 3s 新增报错行 0 存活 6 武将：优香（体操） / 爱丽丝 / 未花 / 妮露 / 日奈（礼服） / 界周仓
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=8/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=8 guid=bbbb535e4518 本页 2026-11-23T15:19:25.208Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-gainPlayerCard:4<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:bbbb535e]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 9/16 局：✅ over 用时 32s 新增报错行 0 存活 2 武将：优香（体操） / 界曹丕
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=9/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=9 guid=bbbb535e4518 本页 2026-11-23T15:19:58.627Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_bunny"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-xiantu:0<-trigger:0<-arrangeTrigger:0<-phaseUse:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 10/16 局：✅ over 用时 20s 新增报错行 0 存活 4 武将：优香（体操） / 爱丽丝 / 优香 / 谋韩当
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=10/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=10 guid=bbbb535e4518 本页 2026-11-23T15:20:20.162Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 11/16 局：✅ over 用时 23s 新增报错行 0 存活 7 武将：优香（睡衣） / 妮露（制服） / 白子（骑行） / 界颜良文丑 / 妮露 / 孙策 / 雷电将军
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=11/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=11 guid=bbbb535e4518 本页 2026-11-23T15:20:44.626Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice_maid"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-die:4<-dying:2<-damage:5<-sha:0<-useCard:12<-yomi_ba_zuandan2:0<-useSkill:2
+[G:bbbb535e]     · 心跳 61s 存活=2 auto=true over=false imchoosing=false 事件=yomi_respond_watch:0<-trigger:0<-arrangeTrigger:0<-useCardToTargeted:0<-useCard:10<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:bbbb535e] 第 12/16 局：✅ over 用时 91s 新增报错行 0 存活 1 武将：优香（体操）
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=12/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=12 guid=bbbb535e4518 本页 2026-11-23T15:22:17.073Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 13/16 局：✅ over 用时 26s 新增报错行 0 存活 2 武将：刘禅 / 谋貂蝉
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=13/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=13 guid=bbbb535e4518 本页 2026-11-23T15:22:44.473Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 14/16 局：✅ over 用时 27s 新增报错行 0 存活 3 武将：优香（体操） / 界曹叡 / 爱丽丝（临战）
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=14/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=14 guid=bbbb535e4518 本页 2026-11-23T15:23:13.864Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=lose:5<-loseToDiscardpile:0<-recast:0<-_recasting:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:bbbb535e]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:bbbb535e] 第 15/16 局：✅ over 用时 45s 新增报错行 0 存活 3 武将：优香（体操） / 谋郭淮 / 界钟会
+[G:bbbb535e]   [续跑] 页面重载后接着跑 done=15/16 guid=bbbb535e4518
+[G:bbbb535e]   [批次] total=16 done=15 guid=bbbb535e4518 本页 2026-11-23T15:24:01.303Z
+[G:bbbb535e]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+150ms hero_src=localStorage continue_name_before=["yomi_ba_mika_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:bbbb535e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:bbbb535e]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-jiang:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayered:0<-useCard:9<-chooseToUse:4<-phaseUse:3
+[G:bbbb535e] 第 16/16 局：✅ over 用时 14s 新增报错行 0 存活 6 武将：优香 / 未花 / 爱丽丝 / 花子（泳装） / 界曹叡 / 优香（体操）
+[G:bbbb535e] ===== AUTO MATCH FINISHED 2026-11-23T15:24:18.098Z done 16/16 guid=bbbb535e4518 =====（已恢复速度设置）
+
+[G:d7b90ec6] ===== AUTO MATCH START 2026-11-23T15:25:50.683Z target 16 matches guid=d7b90ec6266c =====
+[G:d7b90ec6]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:d7b90ec6]   [环境] characterPack 全部键=
+[G:d7b90ec6]   [批次] total=16 done=0 guid=d7b90ec6266c 本页 2026-11-23T15:25:50.738Z
+[G:d7b90ec6]   [启动] 点击模式：身份 @ 2026-11-23T15:25:56.810Z
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 1/16 局：✅ over 用时 12s 新增报错行 0 存活 6 武将：优香（体操） / 妮露 / 爱丽丝（临战） / 花子 / 摩拉克斯 / 陈到
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=1/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=1 guid=d7b90ec6266c 本页 2026-11-23T15:26:11.089Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 30s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 60s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     ⚠ 【长停留】事件链已 60s 未变：gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 2/16 局：✅ over 用时 77s 新增报错行 0 存活 3 武将：优香（体操） / 界司马懿 / 界刘禅
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=2/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=2 guid=d7b90ec6266c 本页 2026-11-23T15:27:29.517Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-yomi_zheshe:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:d7b90ec6] 第 3/16 局：✅ over 用时 18s 新增报错行 0 存活 1 武将：星野（泳装）
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=3/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=3 guid=d7b90ec6266c 本页 2026-11-23T15:27:49.918Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:d7b90ec6]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=olliangyin:0<-trigger:0<-arrangeTrigger:0<-addToExpansion:4<-olkongsheng:0<-trigger:0<-arrangeTrigger:0<-phaseZhunbei:0<-phase:9
+[G:d7b90ec6] 第 4/16 局：✅ over 用时 50s 新增报错行 0 存活 3 武将：优香（体操） / 妮露（邦尼） / 界凌统
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=4/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=4 guid=d7b90ec6266c 本页 2026-11-23T15:28:41.323Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 5/16 局：✅ over 用时 18s 新增报错行 0 存活 6 武将：优香（体操） / 妮露（邦尼） / 未花（泳装） / 许攸 / 界曹操 / 优香（睡衣）
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=5/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=5 guid=d7b90ec6266c 本页 2026-11-23T15:29:01.743Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=useCard:16<-yomi_shengri_danggao_use:0<-trigger:0<-arrangeTrigger:0<-phaseZhunbei:0<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 6/16 局：✅ over 用时 38s 新增报错行 0 存活 5 武将：优香（体操） / 妮露 / 梓（泳装） / 优香（睡衣） / 刘表
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=6/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=6 guid=d7b90ec6266c 本页 2026-11-23T15:29:42.196Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=lose:5<-discard:0<-sbqingzheng:0<-trigger:0<-arrangeTrigger:0<-phaseUse:2<-phase:9<-phaseLoop:0<-game:7
+[G:d7b90ec6]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 60s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-gainPlayerCard:4<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:d7b90ec6]     · 心跳 91s 存活=3 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 121s 存活=3 auto=true over=false imchoosing=false 事件=yomi_respond_watch:0<-trigger:0<-arrangeTrigger:0<-useCardToTargeted:0<-useCard:10<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:d7b90ec6] 第 7/16 局：✅ over 用时 142s 新增报错行 0 存活 2 武将：优香（体操） / 优香
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=7/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=7 guid=d7b90ec6266c 本页 2026-11-23T15:32:06.659Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=lose:5<-discard:0<-chooseToDiscard:4<-phaseDiscard:1<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 8/16 局：✅ over 用时 3s 新增报错行 0 存活 7 武将：优香（体操） / 爱丽丝（女仆） / 花子 / 优香（睡衣） / 亚子 / 王基 / 未花
+[G:d7b90ec6]   [下一局] 开局 mode=identity hero=优香（体操） 武将库=37
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=8/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=8 guid=d7b90ec6266c 本页 2026-11-23T15:32:13.230Z
+[G:d7b90ec6]   [选将·续跑重臂] 已就绪 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_gym"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 9/16 局：✅ over 用时 24s 新增报错行 0 存活 3 武将：优香（体操） / 妮露（制服） / 潘璋马忠
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=9/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=9 guid=d7b90ec6266c 本页 2026-11-23T15:32:39.663Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-rezhiheng:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:d7b90ec6] 第 10/16 局：✅ over 用时 9s 新增报错行 0 存活 7 武将：优香（体操） / 花子（泳装） / 梓 / 钟会 / 张郃 / 张绣 / 星野（泳装）
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=10/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=10 guid=d7b90ec6266c 本页 2026-11-23T15:32:51.107Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 30s 存活=8 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_baoji2_buff:0<-trigger:0<-arrangeTrigger:0<-damage:2<-sha:0<-useCard:12<-yomi_houfa_zhiren_watch:0<-trigger:0
+[G:d7b90ec6] 第 11/16 局：✅ over 用时 36s 新增报错行 0 存活 5 武将：妮露（邦尼） / 莉音（临战） / 花子 / 界华佗 / 亚子（礼服）
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=11/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=11 guid=d7b90ec6266c 本页 2026-11-23T15:33:29.536Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 12/16 局：✅ over 用时 18s 新增报错行 0 存活 6 武将：梓（泳装） / 爱丽丝（临战） / 界袁绍 / 界廖化 / 卢植 / 白子（恐怖）
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=12/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=12 guid=d7b90ec6266c 本页 2026-11-23T15:33:49.922Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 61s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-yomi_suoruisendadi_chui_skill:0<-trigger:0<-arrangeTrigger:0<-phase:11<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 13/16 局：✅ over 用时 67s 新增报错行 0 存活 3 武将：优香（体操） / 妮露（邦尼） / 界诸葛诞
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=13/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=13 guid=d7b90ec6266c 本页 2026-11-23T15:34:59.308Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-yomi_huanyu_xiaodian:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:d7b90ec6]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=judge:0<-phaseJudge:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 61s 存活=4 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6]     · 心跳 91s 存活=3 auto=true over=false imchoosing=false 事件=judge:0<-yomi_shenxingtaibao_zhima_skill:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:d7b90ec6]     · 心跳 121s 存活=3 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 14/16 局：✅ over 用时 123s 新增报错行 0 存活 2 武将：优香（体操） / 界张角
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=14/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=14 guid=d7b90ec6266c 本页 2026-11-23T15:37:03.764Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+400ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=useCard:8<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0<-phase:1
+[G:d7b90ec6] 第 15/16 局：✅ over 用时 8s 新增报错行 0 存活 6 武将：优香（体操） / 爱丽丝 / 花子（泳装） / 花子 / 界徐庶 / 岑昏
+[G:d7b90ec6]   [续跑] 页面重载后接着跑 done=15/16 guid=d7b90ec6266c
+[G:d7b90ec6]   [批次] total=16 done=15 guid=d7b90ec6266c 本页 2026-11-23T15:37:13.491Z
+[G:d7b90ec6]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_azusa_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:d7b90ec6]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d7b90ec6]   [进局] 存活=8 auto=true 事件=addToExpansion:3<-qixing2:0<-trigger:0<-arrangeTrigger:0<-phaseDraw:4<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:d7b90ec6] 第 16/16 局：✅ over 用时 23s 新增报错行 0 存活 6 武将：优香（体操） / 妮露 / 界孟获 / 白子 / 梓（泳装） / 陈群
+[G:d7b90ec6] ===== AUTO MATCH FINISHED 2026-11-23T15:37:39.358Z done 16/16 guid=d7b90ec6266c =====（已恢复速度设置）
+
+[G:00ff484f] ===== AUTO MATCH START 2026-11-23T15:39:00.052Z target 16 matches guid=00ff484f8007 =====
+[G:00ff484f]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:00ff484f]   [环境] characterPack 全部键=
+[G:00ff484f]   [批次] total=16 done=0 guid=00ff484f8007 本页 2026-11-23T15:39:00.107Z
+[G:00ff484f]   [启动] 点击模式：身份 @ 2026-11-23T15:39:06.198Z
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=0/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=0 guid=00ff484f8007 本页 2026-11-23T15:39:07.495Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 1/16 局：✅ over 用时 23s 新增报错行 0 存活 3 武将：优香（体操） / 谋孙策 / 凌统
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=1/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=1 guid=00ff484f8007 本页 2026-11-23T15:39:31.898Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_uniform"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=useCard:8<-xinshensu_2:0<-trigger:0<-arrangeTrigger:0<-phaseUse:1<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 2/16 局：✅ over 用时 56s 新增报错行 0 存活 1 武将：优香（睡衣）
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=2/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=2 guid=00ff484f8007 本页 2026-11-23T15:40:29.288Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 3/16 局：✅ over 用时 14s 新增报错行 0 存活 2 武将：优香（体操） / 花子（泳装）
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=3/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=3 guid=00ff484f8007 本页 2026-11-23T15:40:44.701Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=rexingxue:0<-trigger:0<-arrangeTrigger:0<-phaseJieshu:0<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=rezaiqi:0<-trigger:0<-arrangeTrigger:0<-phaseJieshu:0<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 4/16 局：✅ over 用时 39s 新增报错行 0 存活 5 武将：优香（体操） / 梓 / 神张辽 / 谋黄月英 / 界孟获
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=4/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=4 guid=00ff484f8007 本页 2026-11-23T15:41:26.077Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-chooseToGive:4<-spmingxuan:0<-trigger:0<-arrangeTrigger:0<-phaseUse:2<-phase:9<-phaseLoop:0<-game:7
+[G:00ff484f] 第 5/16 局：✅ over 用时 21s 新增报错行 0 存活 3 武将：莉音（临战） / 凯伊 / 界董卓
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=5/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=5 guid=00ff484f8007 本页 2026-11-23T15:41:49.532Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 6/16 局：✅ over 用时 18s 新增报错行 0 存活 6 武将：优香（体操） / 妮露（邦尼） / 花子（泳装） / 界鲁肃 / 妮露（邦尼） / 谋孙权
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=6/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=6 guid=00ff484f8007 本页 2026-11-23T15:42:09.978Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 7/16 局：✅ over 用时 17s 新增报错行 0 存活 6 武将：优香（体操） / 优香（睡衣） / 妮露（制服） / 妮露（邦尼） / 谋贾诩 / 莉音
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=7/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=7 guid=00ff484f8007 本页 2026-11-23T15:42:28.362Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-gainPlayerCard:4<-shunshou:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:00ff484f]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=useCard:8<-yomi_weizao_zhangdan_watch:0<-trigger:0<-arrangeTrigger:0<-recover:0<-yomi_ba_bushui:0<-trigger:0<-arrangeTrigger:0<-phaseZhunbei:0
+[G:00ff484f] 第 8/16 局：✅ over 用时 42s 新增报错行 0 存活 2 武将：界刘备 / 未花（泳装）
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=8/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=8 guid=00ff484f8007 本页 2026-11-23T15:43:12.787Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 9/16 局：✅ over 用时 17s 新增报错行 0 存活 6 武将：优香（体操） / 妮露（制服） / 未花 / 关平 / 神张辽 / 华佗
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=9/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=9 guid=00ff484f8007 本页 2026-11-23T15:43:31.203Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:00ff484f] 第 10/16 局：✅ over 用时 9s 新增报错行 0 存活 5 武将：优香（体操） / 花子 / 妮露 / 花子（泳装） / 界刘备
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=10/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=10 guid=00ff484f8007 本页 2026-11-23T15:43:42.602Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 11/16 局：✅ over 用时 11s 新增报错行 0 存活 7 武将：优香（睡衣） / 爱丽丝（女仆） / 爱丽丝（临战） / 界朱治 / 于吉 / 星野（临战）防御 / 孙亮
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=11/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=11 guid=00ff484f8007 本页 2026-11-23T15:43:54.985Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 30s 存活=4 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 12/16 局：✅ over 用时 33s 新增报错行 0 存活 2 武将：优香（体操） / 妮露（制服）
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=12/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=12 guid=00ff484f8007 本页 2026-11-23T15:44:30.376Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_key"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     ⚠ 【长停留】事件链已 60s 未变：phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 61s 存活=3 auto=true over=false imchoosing=false 事件=judge:0<-yomi_shenxingtaibao_zhima_skill:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:00ff484f]     · 心跳 91s 存活=3 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 121s 存活=2 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_biekan:0<-trigger:0<-arrangeTrigger:0<-damage:2<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:00ff484f]     · 心跳 151s 存活=2 auto=true over=false imchoosing=false 事件=yomi_respond_watch:0<-trigger:0<-arrangeTrigger:0<-useCardToTargeted:0<-useCard:10<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:00ff484f]     · 心跳 182s 存活=2 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 13/16 局：✅ over 用时 197s 新增报错行 0 存活 1 武将：妮露（邦尼）
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=13/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=13 guid=00ff484f8007 本页 2026-11-23T15:47:48.784Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=lose:5<-discard:0<-chooseToDiscard:4<-yomi_shijiezhishu_nenzhi_skill:0<-trigger:0<-arrangeTrigger:0<-equip:1<-yomi_shijiezhishu_nenzhi:0<-useCard:12
+[G:00ff484f] 第 14/16 局：✅ over 用时 6s 新增报错行 0 存活 6 武将：优香（体操） / 梓 / 爱丽丝（临战） / 星野（临战）防御 / 界曹冲 / 界杜畿
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=14/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=14 guid=00ff484f8007 本页 2026-11-23T15:47:57.270Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 61s 存活=5 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 91s 存活=4 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     ⚠ 【长停留】事件链已 60s 未变：useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 122s 存活=3 auto=true over=false imchoosing=false 事件=judge:0<-yomi_shenxingtaibao_zhima_skill:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-chooseToUse:4<-yomi_ba_qundun:0<-useSkill:2
+[G:00ff484f]     · 心跳 152s 存活=2 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 182s 存活=2 auto=true over=false imchoosing=false 事件=useCard:8<-yomi_respond_use:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f]     · 心跳 213s 存活=2 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 15/16 局：✅ over 用时 219s 新增报错行 0 存活 1 武将：优香（体操）
+[G:00ff484f]   [续跑] 页面重载后接着跑 done=15/16 guid=00ff484f8007
+[G:00ff484f]   [批次] total=16 done=15 guid=00ff484f8007 本页 2026-11-23T15:51:37.772Z
+[G:00ff484f]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:00ff484f]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:00ff484f]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:00ff484f] 第 16/16 局：✅ over 用时 12s 新增报错行 0 存活 7 武将：优香（体操） / 花子（泳装） / 莉音（临战） / 凯伊 / 界张嶷 / 李儒 / 界貂蝉
+[G:00ff484f] ===== AUTO MATCH FINISHED 2026-11-23T15:51:52.968Z done 16/16 guid=00ff484f8007 =====（已恢复速度设置）
+
+[G:83bddd12] ===== AUTO MATCH START 2026-11-23T15:53:22.878Z target 16 matches guid=83bddd12dbf5 =====
+[G:83bddd12]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:83bddd12]   [环境] characterPack 全部键=
+[G:83bddd12]   [批次] total=16 done=0 guid=83bddd12dbf5 本页 2026-11-23T15:53:22.931Z
+[G:83bddd12]   [启动] 点击模式：身份 @ 2026-11-23T15:53:29.016Z
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=0/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=0 guid=83bddd12dbf5 本页 2026-11-23T15:53:30.325Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_kaidiao:0<-trigger:0<-arrangeTrigger:0<-game:5<-?:?
+[G:83bddd12] 第 1/16 局：✅ over 用时 15s 新增报错行 0 存活 6 武将：优香（体操） / 妮露（制服） / 凯伊 / 神甘宁 / 白子（泳装） / 张嶷
+[G:83bddd12]   [下一局] 开局 mode=identity hero=优香（体操） 武将库=37
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=1/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=1 guid=83bddd12dbf5 本页 2026-11-23T15:53:48.884Z
+[G:83bddd12]   [选将·续跑重臂] 已就绪 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_gym"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=useCard:8<-yomi_jiezhe_zouyue_watch:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-chooseToUse:4<-phaseUse:3<-phase:9
+[G:83bddd12]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 60s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     ⚠ 【长停留】事件链已 60s 未变：gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 2/16 局：✅ over 用时 67s 新增报错行 0 存活 3 武将：优香（体操） / 花子 / 雷电将军
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=2/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=2 guid=83bddd12dbf5 本页 2026-11-23T15:54:57.248Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 3/16 局：✅ over 用时 14s 新增报错行 0 存活 3 武将：优香（体操） / 花子（泳装） / 王平
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=3/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=3 guid=83bddd12dbf5 本页 2026-11-23T15:55:12.667Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 4/16 局：✅ over 用时 12s 新增报错行 0 存活 3 武将：优香（睡衣） / 谋张角 / 界程普
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=4/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=4 guid=83bddd12dbf5 本页 2026-11-23T15:55:27.064Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 5/16 局：✅ over 用时 6s 新增报错行 0 存活 7 武将：优香（体操） / 妮露（邦尼） / 梓（泳装） / 未花 / 张嶷 / 莉音（临战） / 界吕蒙
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=5/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=5 guid=83bddd12dbf5 本页 2026-11-23T15:55:35.485Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:83bddd12] 第 6/16 局：✅ over 用时 3s 新增报错行 0 存活 7 武将：优香（体操） / 妮露（制服） / 未花（泳装） / 花子（泳装） / 辛宪英 / 谋祝融 / 界程普
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=6/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=6 guid=83bddd12dbf5 本页 2026-11-23T15:55:40.864Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=lose:5<-loseToDiscardpile:0<-recast:0<-_recasting:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:83bddd12] 第 7/16 局：✅ over 用时 14s 新增报错行 0 存活 7 武将：优香（体操） / 爱丽丝（女仆） / 莉音（临战） / 爱丽丝（临战） / 日奈（礼服） / 虞翻 / 界诸葛诞
+[G:83bddd12]   [下一局] 开局 mode=identity hero=优香（体操） 武将库=37
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=7/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=7 guid=83bddd12dbf5 本页 2026-11-23T15:55:57.931Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 8/16 局：✅ over 用时 14s 新增报错行 0 存活 3 武将：优香（体操） / 爱丽丝 / 界诸葛诞
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=8/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=8 guid=83bddd12dbf5 本页 2026-11-23T15:56:13.347Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-yomi_ba_qundun:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:83bddd12]     · 心跳 60s 存活=7 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 91s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 121s 存活=4 auto=true over=false imchoosing=false 事件=useCard:8<-yomi_aomi_use:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 151s 存活=4 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 181s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 211s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 9/16 局：✅ over 用时 217s 新增报错行 0 存活 2 武将：优香（体操） / 界刘禅
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=9/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=9 guid=83bddd12dbf5 本页 2026-11-23T15:59:52.821Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:83bddd12] 第 10/16 局：✅ over 用时 14s 新增报错行 0 存活 6 武将：优香（体操） / 凯伊 / 花子（泳装） / 日奈（礼服） / 雷电将军 / 郭嘉
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=10/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=10 guid=83bddd12dbf5 本页 2026-11-23T16:00:08.197Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 11/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：优香（体操） / 爱丽丝（女仆） / 妮露（制服） / 花子 / 亚子 / 界蔡琰 / 界潘璋马忠
+[G:83bddd12]   [下一局] 开局 mode=identity hero=优香（体操） 武将库=37
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=11/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=11 guid=83bddd12dbf5 本页 2026-11-23T16:00:16.200Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-sha:0<-useCard:12<-yomi_ba_huaxue:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0<-game:7
+[G:83bddd12]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-yomi_ba_qundun:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:83bddd12]     · 心跳 60s 存活=2 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 12/16 局：✅ over 用时 83s 新增报错行 0 存活 1 武将：优香（体操）
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=12/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=12 guid=83bddd12dbf5 本页 2026-11-23T16:01:42.598Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     ⚠ 【长停留】事件链已 60s 未变：gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 60s 存活=5 auto=true over=false imchoosing=false 事件=lose:5<-discard:0<-chooseToDiscard:4<-phaseDiscard:1<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 91s 存活=5 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 121s 存活=5 auto=true over=false imchoosing=false 事件=phaseJudge:1<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 151s 存活=4 auto=true over=false imchoosing=false 事件=useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 181s 存活=4 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 13/16 局：✅ over 用时 210s 新增报错行 0 存活 2 武将：优香（体操） / 优香
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=13/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=13 guid=83bddd12dbf5 本页 2026-11-23T16:05:15.054Z
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:83bddd12] 第 14/16 局：✅ over 用时 6s 新增报错行 0 存活 7 武将：优香（体操） / 优香（睡衣） / 莉音（临战） / 花子（泳装） / 王基 / 星野（临战）攻击 / 星野（泳装）
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=14/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=14 guid=83bddd12dbf5 本页 2026-11-23T16:05:23.495Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=useCard:8<-yomi_respond_use:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 61s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     ⚠ 【长停留】事件链已 60s 未变：gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 91s 存活=5 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_biekan:0<-trigger:0<-arrangeTrigger:0<-damage:2<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:83bddd12]     · 心跳 121s 存活=5 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_biekan:0<-trigger:0<-arrangeTrigger:0<-damage:2<-nanman:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:83bddd12]     · 心跳 151s 存活=4 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12]     · 心跳 181s 存活=4 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 15/16 局：✅ over 用时 196s 新增报错行 0 存活 3 武将：谋孟获 / 夏侯氏 / 花子
+[G:83bddd12]   [续跑] 页面重载后接着跑 done=15/16 guid=83bddd12dbf5
+[G:83bddd12]   [批次] total=16 done=15 guid=83bddd12dbf5 本页 2026-11-23T16:08:41.926Z
+[G:83bddd12]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:83bddd12]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:83bddd12]   [进局] 存活=8 auto=true 事件=useSkill:4<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:83bddd12] 第 16/16 局：✅ over 用时 15s 新增报错行 0 存活 3 武将：优香（体操） / 凯伊 / 爱丽丝
+[G:83bddd12] ===== AUTO MATCH FINISHED 2026-11-23T16:09:00.367Z done 16/16 guid=83bddd12dbf5 =====（已恢复速度设置）
+
+[G:14187f6a] ===== AUTO MATCH START 2026-11-23T16:10:43.243Z target 16 matches guid=14187f6abfe3 =====
+[G:14187f6a]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:14187f6a]   [环境] characterPack 全部键=
+[G:14187f6a]   [批次] total=16 done=0 guid=14187f6abfe3 本页 2026-11-23T16:10:43.333Z
+[G:14187f6a]   [启动] 点击模式：身份 @ 2026-11-23T16:10:49.392Z
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=0/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=0 guid=14187f6abfe3 本页 2026-11-23T16:10:50.713Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0<-phase:1<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 1/16 局：✅ over 用时 20s 新增报错行 0 存活 4 武将：妮露（邦尼） / 优香（体操） / 爱丽丝 / 吴懿
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=1/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=1 guid=14187f6abfe3 本页 2026-11-23T16:11:12.120Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+150ms hero_src=localStorage continue_name_before=["yomi_ba_key"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseBool:0<-yomi_weizao_zhangdan_watch:0<-trigger:0<-arrangeTrigger:0<-recover:0<-zongzuo:0<-trigger:0<-arrangeTrigger:0<-phase:0
+[G:14187f6a]     · 心跳 30s 存活=8 auto=true over=false imchoosing=false 事件=lose:3<-yomi_aixinnuosi_bilei_skill:0<-trigger:0<-arrangeTrigger:0<-damage:0<-sha:0<-useCard:12<-yomi_ba_huanxing_extra:0<-trigger:0
+[G:14187f6a]     · 心跳 60s 存活=6 auto=true over=false imchoosing=false 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 2/16 局：✅ over 用时 82s 新增报错行 0 存活 2 武将：优香（体操） / 刘虞
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=2/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=2 guid=14187f6abfe3 本页 2026-11-23T16:12:36.610Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:14187f6a] 第 3/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：优香（体操） / 梓 / 妮露（制服） / 花子（泳装） / 谋于禁 / 曹真 / 优香
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=3/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=3 guid=14187f6abfe3 本页 2026-11-23T16:12:43.029Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseBool:0<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-recast:0<-_recasting:0<-useSkill:2<-chooseToUse:4
+[G:14187f6a] 第 4/16 局：✅ over 用时 14s 新增报错行 0 存活 6 武将：优香（体操） / 未花（泳装） / 优香 / 谋祝融 / 星野（临战）攻击 / 徐盛
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=4/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=4 guid=14187f6abfe3 本页 2026-11-23T16:12:59.449Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=gain:4<-sbxuanhuo:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 5/16 局：✅ over 用时 23s 新增报错行 0 存活 4 武将：优香（体操） / 妮露（邦尼） / 谋法正 / 界李典
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=5/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=5 guid=14187f6abfe3 本页 2026-11-23T16:13:23.867Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 6/16 局：✅ over 用时 45s 新增报错行 0 存活 6 武将：优香（体操） / 优香（睡衣） / 凯伊 / 花子 / 岑昏 / 袁术
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=6/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=6 guid=14187f6abfe3 本页 2026-11-23T16:14:11.316Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=useSkill:4<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 7/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：优香（体操） / 未花（泳装） / 爱丽丝（临战） / 梓 / 界钟繇 / 刘表 / 界曹叡
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=7/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=7 guid=14187f6abfe3 本页 2026-11-23T16:14:17.723Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0
+[G:14187f6a]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-yomi_suoruisendadi_chui_skill:0<-trigger:0<-arrangeTrigger:0<-phase:11<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 8/16 局：✅ over 用时 35s 新增报错行 0 存活 4 武将：优香（体操） / 未花 / 郝昭 / 界庞德
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=8/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=8 guid=14187f6abfe3 本页 2026-11-23T16:14:54.217Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-sbxueyi:0<-trigger:0<-arrangeTrigger:0<-useCardToTargeted:0<-useCard:10<-chooseToUse:4<-phaseUse:3
+[G:14187f6a] 第 9/16 局：✅ over 用时 6s 新增报错行 0 存活 6 武将：优香（体操） / 莉音（临战） / 爱丽丝（临战） / 谋张角 / 谋法正 / 未花
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=9/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=9 guid=14187f6abfe3 本页 2026-11-23T16:15:02.628Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_bunny"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseButton:0<-jiaozhao:0<-useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 10/16 局：✅ over 用时 8s 新增报错行 0 存活 4 武将：优香（体操） / 花子（泳装） / 爱丽丝 / 白子（骑行）
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=10/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=10 guid=14187f6abfe3 本页 2026-11-23T16:15:12.057Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 11/16 局：✅ over 用时 30s 新增报错行 0 存活 4 武将：未花 / 凯伊 / 界诸葛诞 / 亚子（礼服）
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=11/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=11 guid=14187f6abfe3 本页 2026-11-23T16:15:44.476Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_uniform"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=useSkill:4<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a]     · 心跳 60s 存活=4 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 12/16 局：✅ over 用时 86s 新增报错行 0 存活 2 武将：优香（体操） / 未花（泳装）
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=12/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=12 guid=14187f6abfe3 本页 2026-11-23T16:17:12.909Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 13/16 局：✅ over 用时 26s 新增报错行 0 存活 5 武将：优香（体操） / 爱丽丝（女仆） / 妮露 / 吴懿 / 伊籍
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=13/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=13 guid=14187f6abfe3 本页 2026-11-23T16:17:40.332Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=lose:5<-discard:0<-chooseToDiscard:4<-phaseDiscard:1<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a]     · 心跳 30s 存活=7 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 14/16 局：✅ over 用时 36s 新增报错行 0 存活 4 武将：优香（体操） / 优香 / 妮露（邦尼） / 凯伊
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=14/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=14 guid=14187f6abfe3 本页 2026-11-23T16:18:17.755Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a]     · 心跳 30s 存活=2 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:14187f6a] 第 15/16 局：✅ over 用时 44s 新增报错行 0 存活 1 武将：优香（体操）
+[G:14187f6a]   [续跑] 页面重载后接着跑 done=15/16 guid=14187f6abfe3
+[G:14187f6a]   [批次] total=16 done=15 guid=14187f6abfe3 本页 2026-11-23T16:19:03.216Z
+[G:14187f6a]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:14187f6a]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:14187f6a]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-yomi_xianyi_suoniao:0<-useCard:12<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0
+[G:14187f6a] 第 16/16 局：✅ over 用时 9s 新增报错行 0 存活 6 武将：优香（体操） / 花子 / 爱丽丝 / 未花（泳装） / 吕蒙 / 界庞德
+[G:14187f6a] ===== AUTO MATCH FINISHED 2026-11-23T16:19:15.431Z done 16/16 guid=14187f6abfe3 =====（已恢复速度设置）
+
+[G:6cda7361] ===== AUTO MATCH START 2026-11-23T18:52:20.282Z target 16 matches guid=6cda73612c1c =====
+[G:6cda7361]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:6cda7361]   [环境] characterPack 全部键=
+[G:6cda7361]   [批次] total=16 done=0 guid=6cda73612c1c 本页 2026-11-23T18:52:20.345Z
+[G:6cda7361]   [启动] 点击模式：身份 @ 2026-11-23T18:52:26.428Z
+[G:6cda7361]   [续跑] 页面重载后接着跑 done=0/16 guid=6cda73612c1c
+[G:6cda7361]   [批次] total=16 done=0 guid=6cda73612c1c 本页 2026-11-23T18:52:27.667Z
+[G:6cda7361]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:6cda7361]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:6cda7361]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0<-phase:1<-phaseLoop:0<-game:7<-?:?
+[G:6cda7361] 第 1/16 局：✅ over 用时 6s 新增报错行 0 存活 7 武将：妮露 / 爱丽丝 / 爱丽丝（临战） / 界郭图逢纪 / 刘表 / 孙登 / 界左慈
+[G:6cda7361]   [续跑] 页面重载后接着跑 done=1/16 guid=6cda73612c1c
+[G:6cda7361]   [批次] total=16 done=1 guid=6cda73612c1c 本页 2026-11-23T18:52:35.984Z
+[G:6cda7361]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:6cda7361]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:6cda7361]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+
+[G:4d555db7] ===== AUTO MATCH START 2026-11-23T19:06:38.290Z target 16 matches guid=4d555db7bfc4 =====
+[G:4d555db7]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:4d555db7]   [环境] characterPack 全部键=
+[G:4d555db7]   [批次] total=16 done=0 guid=4d555db7bfc4 本页 2026-11-23T19:06:38.350Z
+[G:4d555db7]   [启动] 点击模式：身份 @ 2026-11-23T19:06:44.427Z
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=0/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=0 guid=4d555db7bfc4 本页 2026-11-23T19:06:45.643Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 1/16 局：✅ over 用时 26s 新增报错行 0 存活 2 武将：谋张角 / 界荀攸
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=1/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=1 guid=4d555db7bfc4 本页 2026-11-23T19:07:12.965Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_uniform"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 2/16 局：✅ over 用时 9s 新增报错行 0 存活 7 武将：妮露 / 未花（泳装） / 凯伊 / 爱丽丝（临战） / 界曹真 / 白子（泳装） / 界李儒
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=2/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=2 guid=4d555db7bfc4 本页 2026-11-23T19:07:24.275Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 3/16 局：✅ over 用时 42s 新增报错行 0 存活 4 武将：妮露 / 优香 / 白子（骑行） / 星野（临战）攻击
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=3/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=3 guid=4d555db7bfc4 本页 2026-11-23T19:08:08.602Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_bunny"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 4/16 局：✅ over 用时 11s 新增报错行 0 存活 5 武将：妮露 / 优香（睡衣） / 爱丽丝 / 马谡 / 未花
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=4/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=4 guid=4d555db7bfc4 本页 2026-11-23T19:08:20.904Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-wuzhong:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:4d555db7] 第 5/16 局：✅ over 用时 14s 新增报错行 0 存活 1 武将：界袁绍
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=5/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=5 guid=4d555db7bfc4 本页 2026-11-23T19:08:36.210Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 6/16 局：✅ over 用时 24s 新增报错行 0 存活 6 武将：优香（体操） / 界周仓 / 曹冲 / 界赵云 / 妮露（邦尼） / 谋张角
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=6/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=6 guid=4d555db7bfc4 本页 2026-11-23T19:09:02.528Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice_maid"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 7/16 局：✅ over 用时 30s 新增报错行 0 存活 5 武将：花子 / 未花（泳装） / 梓（泳装） / 日奈（礼服） / 凯伊
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=7/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=7 guid=4d555db7bfc4 本页 2026-11-23T19:09:34.854Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 8/16 局：✅ over 用时 17s 新增报错行 0 存活 2 武将：优香 / 花子（泳装）
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=8/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=8 guid=4d555db7bfc4 本页 2026-11-23T19:09:53.184Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 9/16 局：✅ over 用时 20s 新增报错行 0 存活 4 武将：妮露 / 花子 / 界赵云 / 爱丽丝（女仆）
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=9/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=9 guid=4d555db7bfc4 本页 2026-11-23T19:10:14.487Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 10/16 局：✅ over 用时 17s 新增报错行 0 存活 5 武将：妮露 / 爱丽丝（临战） / 星野（临战） / 界吴国太 / 白子（恐怖）
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=10/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=10 guid=4d555db7bfc4 本页 2026-11-23T19:10:32.796Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=undefined after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:4d555db7] 第 11/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：妮露 / 花子（泳装） / 妮露（制服） / 未花 / 孙休 / 若藻（泳装） / 界荀攸
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=11/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=11 guid=4d555db7bfc4 本页 2026-11-23T19:10:39.139Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 12/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：妮露 / 优香 / 优香（体操） / 莉音（临战） / 爱丽丝（女仆） / 谋张角 / 谋黄忠
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=12/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=12 guid=4d555db7bfc4 本页 2026-11-23T19:10:45.471Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa_swim"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=useCard:12<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-wuzhong:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:4d555db7]     · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=judge:0<-yomi_shenyan_damage:0<-trigger:0<-arrangeTrigger:0<-damage:7<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3
+[G:4d555db7] 第 13/16 局：✅ over 用时 36s 新增报错行 0 存活 3 武将：梓 / 界刘备 / 雷电将军
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=13/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=13 guid=4d555db7bfc4 本页 2026-11-23T19:11:23.795Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_azusa"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=useCard:16<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-olxueyi_draw:0<-trigger:0<-arrangeTrigger:0<-phaseUse:2
+[G:4d555db7] 第 14/16 局：✅ over 用时 26s 新增报错行 0 存活 2 武将：梓（泳装） / 谋孙尚香
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=14/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=14 guid=4d555db7bfc4 本页 2026-11-23T19:11:51.154Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_neru_bunny"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 15/16 局：✅ over 用时 9s 新增报错行 0 存活 6 武将：妮露 / 爱丽丝（临战） / 优香（体操） / 若藻 / 雷电将军 / 谋张角
+[G:4d555db7]   [续跑] 页面重载后接着跑 done=15/16 guid=4d555db7bfc4
+[G:4d555db7]   [批次] total=16 done=15 guid=4d555db7bfc4 本页 2026-11-23T19:12:02.465Z
+[G:4d555db7]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_alice_maid"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:4d555db7]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:4d555db7]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:4d555db7] 第 16/16 局：✅ over 用时 14s 新增报错行 0 存活 4 武将：妮露 / 优香（睡衣） / 爱丽丝 / 梓
+[G:4d555db7] ===== AUTO MATCH FINISHED 2026-11-23T19:12:19.166Z done 16/16 guid=4d555db7bfc4 =====（已恢复速度设置）
+
+[G:3842b8f0] ===== AUTO MATCH START 2026-11-23T20:09:48.291Z target 16 matches guid=3842b8f0b731 =====
+[G:3842b8f0]   [环境] url=http://127.0.0.1:4173/ 引擎就绪=false 武将库=0 含yomi的包=
+[G:3842b8f0]   [环境] characterPack 全部键=
+[G:3842b8f0]   [批次] total=16 done=0 guid=3842b8f0b731 本页 2026-11-23T20:09:48.370Z
+[G:3842b8f0]   [启动] 点击模式：身份 @ 2026-11-23T20:09:54.448Z
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=0/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=0 guid=3842b8f0b731 本页 2026-11-23T20:09:55.678Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_yuuka_gym stage=ready+100ms hero_src=localStorage continue_name_before=["yomi_ba_rio_battle"] after=["yomi_ba_yuuka_gym"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 1/16 局：✅ over 用时 23s 新增报错行 0 存活 1 武将：谋孙权
+[G:3842b8f0]   [下一局] 开局 mode=identity hero=妮露 武将库=37
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=1/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=1 guid=3842b8f0b731 本页 2026-11-23T20:10:21.672Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+50ms hero_src=st.hero continue_name_before=undefined after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 2/16 局：✅ over 用时 30s 新增报错行 0 存活 1 武将：曹叡
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=2/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=2 guid=3842b8f0b731 本页 2026-11-23T20:10:53.970Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_mika"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_shoupai_mosha:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7
+[G:3842b8f0] 第 3/16 局：✅ over 用时 3s 新增报错行 0 存活 7 武将：妮露 / 爱丽丝（女仆） / 梓 / 妮露（制服） / 张辽 / 谋大乔 / 谋陈宫
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=3/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=3 guid=3842b8f0b731 本页 2026-11-23T20:10:59.315Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 4/16 局：✅ over 用时 14s 新增报错行 0 存活 4 武将：妮露 / 未花（泳装） / 亚子 / 白子（骑行）
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=4/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=4 guid=3842b8f0b731 本页 2026-11-23T20:11:14.669Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_gym"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-yomi_respond:0<-useCard:12<-yomi_respond_use:0<-useSkill:2<-chooseToUse:4
+[G:3842b8f0] 第 5/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：妮露 / 爱丽丝（女仆） / 梓 / 梓（泳装） / 亚子（礼服） / 界庞德 / 谋夏侯氏
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=5/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=5 guid=3842b8f0b731 本页 2026-11-23T20:11:20.990Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice_battle"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=chooseToRespond:0<-wanjian:0<-useCard:12<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+[G:3842b8f0] 第 6/16 局：✅ over 用时 18s 新增报错行 0 存活 1 武将：神刘备
+[G:3842b8f0]   [下一局] 开局 mode=identity hero=妮露 武将库=37
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=6/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=6 guid=3842b8f0b731 本页 2026-11-23T20:11:42.492Z
+[G:3842b8f0]   [选将·续跑重臂] 已就绪 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_neru"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=chooseToUse:0<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 7/16 局：✅ over 用时 6s 新增报错行 0 存活 7 武将：未花（泳装） / 爱丽丝 / 妮露（制服） / 日奈 / 陈到 / 张昭张纮 / 爱丽丝（女仆）
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=7/16 guid=3842b8f0b731
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_neru_bunny"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 8/16 局：✅ over 用时 9s 新增报错行 0 存活 7 武将：妮露 / 优香（睡衣） / 未花 / 优香（体操） / 界孙鲁班 / 谋关羽 / 孙尚香
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=8/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=8 guid=3842b8f0b731 本页 2026-11-23T20:12:02.119Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_hanako"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=lose:5<-discard:0<-discardPlayerCard:3<-guohe:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+[G:3842b8f0] 第 9/16 局：✅ over 用时 15s 新增报错行 0 存活 6 武将：妮露 / 妮露（邦尼） / 凯伊 / 星野 / 谋甘宁 / 界伏寿
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=9/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=9 guid=3842b8f0b731 本页 2026-11-23T20:12:19.457Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_gym"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=showCards:0<-huogong:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 10/16 局：✅ over 用时 29s 新增报错行 0 存活 1 武将：莉音（临战）
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=10/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=10 guid=3842b8f0b731 本页 2026-11-23T20:12:49.766Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=chooseBool:0<-yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0<-phase:1
+[G:3842b8f0] 第 11/16 局：✅ over 用时 29s 新增报错行 0 存活 2 武将：爱丽丝 / 界曹丕
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=11/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=11 guid=3842b8f0b731 本页 2026-11-23T20:13:20.090Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_hanako_swim"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 12/16 局：✅ over 用时 12s 新增报错行 0 存活 4 武将：妮露 / 爱丽丝（女仆） / 界杜畿 / 界马岱
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=12/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=12 guid=3842b8f0b731 本页 2026-11-23T20:13:34.386Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_mika_swim"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0]     · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_pojia2:0<-trigger:0<-arrangeTrigger:0<-damage:7<-sha:0<-useCard:12<-yomi_ba_zuandan2:0<-useSkill:2
+[G:3842b8f0] 第 13/16 局：✅ over 用时 36s 新增报错行 0 存活 2 武将：优香 / 界许褚
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=13/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=13 guid=3842b8f0b731 本页 2026-11-23T20:14:12.698Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_alice_battle"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=useCard:8<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 14/16 局：✅ over 用时 29s 新增报错行 0 存活 3 武将：妮露（邦尼） / 妮露 / 界刘禅
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=14/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=14 guid=3842b8f0b731 本页 2026-11-23T20:14:42.996Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_mika_swim"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 15/16 局：✅ over 用时 26s 新增报错行 0 存活 6 武将：妮露 / 梓（泳装） / 未花 / 李典 / 吴国太 / 蔡琰
+[G:3842b8f0]   [续跑] 页面重载后接着跑 done=15/16 guid=3842b8f0b731
+[G:3842b8f0]   [批次] total=16 done=15 guid=3842b8f0b731 本页 2026-11-23T20:15:10.580Z
+[G:3842b8f0]   [选将·续跑重臂] 成功 hero=yomi_ba_neru stage=ready+100ms hero_src=st.hero continue_name_before=["yomi_ba_yuuka_pajama"] after=["yomi_ba_neru"] directstart=true
+[G:3842b8f0]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:3842b8f0]   [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0<-game:7<-?:?
+[G:3842b8f0] 第 16/16 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：妮露 / 妮露（制服） / 花子 / 爱丽丝（女仆） / 梓 / 郭皇后 / 界郭嘉
+[G:3842b8f0] ===== AUTO MATCH FINISHED 2026-11-23T20:15:18.212Z done 16/16 guid=3842b8f0b731 =====（已恢复速度设置）
+
+[G:d3109638] ===== AUTO MATCH START 2026-12-04T21:21:50.869Z target 1 matches guid=d31096383bc6 =====
+[G:d3109638]   【页面 alert（已改为非阻塞）】错误文件: http://127.0.0.1:8097/noname/game/index.js | 错误信息: Uncaught TypeError: lib.skill.global.add is not a function | 行号: 6336 | 列号: 20 | TypeError: lib.skill.global.add is not a function |     at Game.addGlobalSkill (http://127.0.0.1:8097/noname/game/index.js:6336:20)
+[G:d3109638]   【页面 confirm（自动化已接管为「确定」）】①无名杀是一款基于GPLv3协议的开源软件 | 你可以在遵守GPLv3协议的基础上任意使用，修改并转发《无名杀》，以及所有基于《无名杀》开发的扩展 | 点击“确定”即代表您认可并接受GPLv3协议↓️ | https://www.gnu.org/licenses/gpl-3.0.html
+[G:d3109638]   [环境] url=http://127.0.0.1:8097/ 引擎就绪=true 武将库=0 含yomi的包=
+[G:d3109638]   [环境] characterPack 全部键=
+[G:d3109638]   [批次] total=1 done=0 guid=d31096383bc6 本页 2026-12-04T21:21:51.306Z
+[G:d3109638]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d3109638]   [进局] 存活=8 auto=true 事件=game:2<-?:?
+[G:d3109638]     · 心跳 30s 存活=8 auto=true over=false imchoosing=false 事件=game:2<-?:?
+[G:d3109638]   [续跑] 页面重载后接着跑 done=0/1 guid=d31096383bc6
+[G:d3109638]   [批次] total=1 done=0 guid=d31096383bc6 本页 2026-12-04T21:22:57.319Z
+[G:d3109638]   [选将·续跑重臂] 跳过: 无可用 hero(三路全空) stage=ready+50ms continue_name_before=undefined hero_src=none
+[G:d3109638]   [启动] 点击模式：身份 @ 2026-12-04T21:23:07.077Z
+[G:d3109638]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:d3109638]   [进局] 存活=8 auto=true 事件=chooseButton:0<-chooseCharacter:0<-game:4<-?:?
+[G:d3109638]   【页面 alert（已改为非阻塞）】错误文件: http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts | 错误信息: W is not defined | 行号: 94 | 列号: 19 | 无名杀版本: 1.11.7 | 构建通道: dev
+[G:d3109638]   【页面 alert（已改为非阻塞）】错误文件: http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts | 错误信息: W is not defined | 行号: 94 | 列号: 19 | 无名杀版本: 1.11.7 | 构建通道: dev
+[G:d3109638]   【页面 alert（已改为非阻塞）】错误文件: http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts | 错误信息: W is not defined | 行号: 94 | 列号: 19 | 无名杀版本: 1.11.7 | 构建通道: dev
+[G:d3109638]     ⚠️ 本局出现**我方**报错（非本体噪音），跳过本局并重开新局 ✓
+[G:d3109638] 第 1/1 局：✅ error-skip 用时 4s 新增报错行 153 存活 8 武将：界韩浩史涣 / 界华佗 / 界郭皇后 / 张春华 / 刘虞 / 界关平 / 陆抗 / 界钟繇
+[G:d3109638]     └ 本局报错明细 （❗可能是我们的 bug）
+[G:d3109638] ===== 2026-12-04T21:23:16.088Z =====
+[G:d3109638] 【unhandledrejection】W is not defined
+[G:d3109638]  栈: ReferenceError: W is not defined
+[G:d3109638]     at GameEvent.eval (eval at packStep (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts:72:22), <anonymous>:11:4)
+[G:d3109638]     at GameEvent.<anonymous> (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts:87:23)
+[G:d3109638]     at GameEvent.content (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/ArrayCompiler.ts:26:34)
+[G:d3109638]     at GameEvent.loop (http://127.0.0.1:8097/noname/library/element/gameEvent.ts:228:27)
+[G:d3109638]     at async http://127.0.0.1:8097/noname/library/element/gameEvent.ts:202:7
+[G:d3109638]     at async http://127.0.0.1:8097/noname/library/element/gameEvent.ts:287:9
+[G:d3109638] 当时事件链: __yomi_probe_after:0 <- trigger:0 <- arrangeTrigger:0 <- judge:2 <- __yomi_probe_before:0 <- trigger:0
+
+[G:d3109638] ===== 2026-12-04T21:23:16.182Z =====
+[G:d3109638] 【unhandledrejection】W is not defined
+[G:d3109638]  栈: ReferenceError: W is not defined
+[G:d3109638]     at GameEvent.eval (eval at packStep (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts:72:22), <anonymous>:11:4)
+[G:d3109638]     at GameEvent.<anonymous> (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts:87:23)
+[G:d3109638]     at GameEvent.content (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/ArrayCompiler.ts:26:34)
+[G:d3109638]     at GameEvent.loop (http://127.0.0.1:8097/noname/library/element/gameEvent.ts:228:27)
+[G:d3109638]     at async http://127.0.0.1:8097/noname/library/element/gameEvent.ts:202:7
+[G:d3109638]     at async http://127.0.0.1:8097/noname/library/element/gameEvent.ts:287:9
+[G:d3109638] 当时事件链: __yomi_probe_after:0 <- trigger:0 <- arrangeTrigger:0 <- judge:2 <- __yomi_probe_before:0 <- trigger:0
+
+[G:d3109638] ===== 2026-12-04T21:23:16.236Z =====
+[G:d3109638] 【unhandledrejection】W is not defined
+[G:d3109638]  栈: ReferenceError: W is not defined
+[G:d3109638]     at GameEvent.eval (eval at packStep (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts:72:22), <anonymous>:11:4)
+[G:d3109638]     at GameEvent.<anonymous> (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts:87:23)
+[G:d3109638]     at GameEvent.content (http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/ArrayCompiler.ts:26:34)
+[G:d3109638]     at GameEvent.loop (http://127.0.0.1:8097/noname/library/element/gameEvent.ts:228:27)
+[G:d3109638]     at async http://127.0.0.1:8097/noname/library/element/gameEvent.ts:202:7
+[G:d3109638]     at async http://127.0.0.1:8097/noname/library/element/gameEvent.ts:287:9
+[G:d3109638] 当时事件链: __yomi_probe_after:0 <- trigger:0 <- arrangeTrigger:0 <- judge:2 <- __yomi_probe_before:0 <- trigger:0
+
+[G:d3109638] ===== 2026-12-04T21:23:16.269Z =====
+[G:d3109638] 【console.error】[yomi] (alert) 错误文件: http://127.0.0.1:8097/noname/library/element/GameEvent/compilers/StepCompiler.ts
+[G:d3109638] 错误信息: W is not defined
+[G:d3109638] 行号: 94
+[G:d3109638] 列号: 19
+[G:d3109638] 无名杀版本: 1.11.7
+[G:d3109638] 构建通道: dev
+
+[G:595277fc] ===== AUTO MATCH START 2026-12-04T21:23:41.996Z target 1 matches guid=595277fccbee =====
+[G:595277fc]   【页面 confirm（自动化已接管为「确定」）】①无名杀是一款基于GPLv3协议的开源软件 | 你可以在遵守GPLv3协议的基础上任意使用，修改并转发《无名杀》，以及所有基于《无名杀》开发的扩展 | 点击“确定”即代表您认可并接受GPLv3协议↓️ | https://www.gnu.org/licenses/gpl-3.0.html
+[G:595277fc]   [环境] url=http://127.0.0.1:8097/ 引擎就绪=true 武将库=0 含yomi的包=
+[G:595277fc]   [环境] characterPack 全部键=
+[G:595277fc]   [批次] total=1 done=0 guid=595277fccbee 本页 2026-12-04T21:23:42.326Z
+[G:595277fc]   [进局] 存活=8 auto=true 事件=game:2<-?:?
+[G:595277fc]     · 心跳 30s 存活=8 auto=true over=false imchoosing=false 事件=game:2<-?:?
+[G:595277fc]   [续跑] 页面重载后接着跑 done=0/1 guid=595277fccbee
+[G:595277fc]   [批次] total=1 done=0 guid=595277fccbee 本页 2026-12-04T21:24:57.325Z
+[G:595277fc]   [选将·续跑重臂] 跳过: 无可用 hero(三路全空) stage=ready+50ms continue_name_before=undefined hero_src=none
+
+[G:900d9e0e] ===== AUTO MATCH START 2026-12-04T21:25:18.162Z target 1 matches guid=900d9e0e8b37 =====
+[G:900d9e0e]   【页面 confirm（自动化已接管为「确定」）】①无名杀是一款基于GPLv3协议的开源软件 | 你可以在遵守GPLv3协议的基础上任意使用，修改并转发《无名杀》，以及所有基于《无名杀》开发的扩展 | 点击“确定”即代表您认可并接受GPLv3协议↓️ | https://www.gnu.org/licenses/gpl-3.0.html
+[G:900d9e0e]   [环境] url=http://127.0.0.1:8097/ 引擎就绪=true 武将库=0 含yomi的包=
+[G:900d9e0e]   [环境] characterPack 全部键=
+[G:900d9e0e]   [批次] total=1 done=0 guid=900d9e0e8b37 本页 2026-12-04T21:25:18.272Z
+[G:900d9e0e]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:900d9e0e]   [进局] 存活=8 auto=true 事件=game:1<-?:?
+
+[G:e3210df4] ===== AUTO MATCH START 2026-12-04T21:26:28.113Z target 1 matches guid=e3210df4c051 =====
+[G:e3210df4]   【页面 confirm（自动化已接管为「确定」）】①无名杀是一款基于GPLv3协议的开源软件 | 你可以在遵守GPLv3协议的基础上任意使用，修改并转发《无名杀》，以及所有基于《无名杀》开发的扩展 | 点击“确定”即代表您认可并接受GPLv3协议↓️ | https://www.gnu.org/licenses/gpl-3.0.html
+[G:e3210df4]   [环境] url=http://127.0.0.1:8097/ 引擎就绪=true 武将库=0 含yomi的包=
+[G:e3210df4]   [环境] characterPack 全部键=
+[G:e3210df4]   [批次] total=1 done=0 guid=e3210df4c051 本页 2026-12-04T21:26:28.216Z
+[G:e3210df4]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:e3210df4]   [进局] 存活=8 auto=true 事件=game:1<-?:?
+[G:e3210df4]   【页面 alert（已改为非阻塞）】错误文件: 未知文件 | 错误信息: play() failed because the user didn't interact with the document first. | 行号: undefined | 列号: undefined | 无名杀版本: 1.11.7 | 构建通道: dev
+
+[G:cdc87a62] ===== AUTO MATCH START 2026-12-06T01:34:59.880Z target 1 matches guid=cdc87a625326 =====
+[G:cdc87a62]   [环境] url=http://127.0.0.1:8081/?yomiProbe=1 引擎就绪=true 武将库=37 含yomi的包=yomi_char_genshin,yomi_char_test,yomi_char_ba
+[G:cdc87a62]   [环境] characterPack 全部键=standard,shenhua,extra,yijiang,sp,refresh,onlyOL,sp2,newjiang,yingbian,clan,mobile,collab,xianding,bingshi,sixiang,shiji,sxrm,sb,old,jsrg,huicui,tw,diy,yomi_char_genshin,key,yomi_char_test,yomi_char_ba,offline
+[G:cdc87a62]   [批次] total=1 done=0 guid=cdc87a625326 本页 2026-12-06T01:35:00.040Z
+[G:cdc87a62]   [噪声白名单] 外部加载 5 条（_yomi_noise.txt）
+[G:cdc87a62]   [进局] 存活=8 auto=true 事件=chooseButton:0<-chooseCharacter:0<-game:4<-?:?
+[G:cdc87a62]     · 心跳 30s 存活=6 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+[G:cdc87a62] 第 1/1 局：✅ over 用时 50s 新增报错行 0 存活 2 武将：界高顺 / 谋马超
+[G:cdc87a62] ===== AUTO MATCH FINISHED 2026-12-06T01:35:56.884Z done 1/1 guid=cdc87a625326 =====（已恢复速度设置）
+
+[G:cdc87a62] ===== AUTO MATCH START 2026-12-06T01:48:32.993Z target 1 matches guid=cdc87a625326 =====
+[G:cdc87a62]   [环境] url=http://127.0.0.1:8081/?yomiProbe=1 引擎就绪=true 武将库=37 含yomi的包=yomi_char_genshin,yomi_char_test,yomi_char_ba
+[G:cdc87a62]   [环境] characterPack 全部键=standard,shenhua,extra,yijiang,sp,refresh,onlyOL,sp2,newjiang,yingbian,clan,mobile,collab,xianding,bingshi,sixiang,shiji,sxrm,sb,old,jsrg,huicui,tw,diy,yomi_char_genshin,key,yomi_char_test,yomi_char_ba,offline
+[G:cdc87a62]   [批次] total=1 done=0 guid=cdc87a625326 本页 2026-12-06T01:48:33.072Z
+[G:cdc87a62]   [进局] 存活=2 auto=true 事件=useCard:0<-?:?
+[G:cdc87a62] 第 1/1 局：✅ over 用时 0s 新增报错行 0 存活 2 武将：界高顺 / 谋马超
+[G:cdc87a62] ===== AUTO MATCH FINISHED 2026-12-06T01:48:35.230Z done 1/1 guid=cdc87a625326 =====（已恢复速度设置）

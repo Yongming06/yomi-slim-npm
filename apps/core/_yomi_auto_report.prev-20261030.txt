@@ -1,0 +1,95 @@
+
+===== AUTO MATCH START 2026-10-27T15:55:59.712Z target 20 matches =====
+  [环境] url=http://127.0.0.1:8081/ 引擎就绪=false 武将库=0 含yomi的包=
+  [环境] characterPack 全部键=
+  [批次] total=20 done=0 本页 2026-10-27T15:55:59.820Z
+  [批次] 开局 mode=identity hero=(随机) 武将库=0
+  [批次] total=20 done=0 本页 2026-10-27T15:56:10.058Z
+  [进局] 存活=8 auto=true 事件=chooseButton:0<-chooseCharacter:0<-game:4<-?:?
+第 1/20 局：✅ over 用时 8s 新增报错行 0 存活 4 武将：卧龙 / 花子（泳装） / 谋孟获 / 爱丽丝（临战）
+  [下一局] 开局 mode=identity hero=星野（临战）攻击 武将库=37
+  [批次] total=20 done=1 本页 2026-10-27T15:56:21.277Z
+  [进局] 存活=8 auto=true 事件=chooseToUse:0<-_wuxie:2<-trigger:0<-arrangeTrigger:0<-wuzhong:0
+第 2/20 局：✅ over 用时 12s 新增报错行 0 存活 6 武将：星野（临战）攻击 / 花子 / 若藻（泳装） / 梓 / 星野（泳装） / 未花
+  [下一局] 开局 mode=identity hero=星野（临战）防御 武将库=37
+  [批次] total=20 done=2 本页 2026-10-27T15:56:39.055Z
+  [进局] 存活=8 auto=true 事件=chooseTarget:0<-yomi_ba_qianpai2:0<-trigger:0<-arrangeTrigger:0<-game:5
+第 3/20 局：✅ over 用时 15s 新增报错行 0 存活 6 武将：白子（骑行） / 爱丽丝（临战） / 谋孟获 / 妮露（邦尼） / 优香 / 白子（泳装）
+  [下一局] 开局 mode=identity hero=梓 武将库=37
+  [批次] total=20 done=3 本页 2026-10-27T15:56:57.851Z
+  [进局] 存活=8 auto=true 事件=chooseBool:0<-trigger:0<-arrangeTrigger:0<-phaseZhunbei:0<-phase:9
+    · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=useCard:16<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+第 4/20 局：✅ over 用时 39s 新增报错行 0 存活 1 武将：梓
+  [下一局] 开局 mode=identity hero=梓（泳装） 武将库=37
+  [批次] total=20 done=4 本页 2026-10-27T15:57:40.626Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0
+第 5/20 局：✅ over 用时 29s 新增报错行 0 存活 4 武将：爱丽丝 / 优香（体操） / 梓 / 星野（临战）防御
+  [下一局] 开局 mode=identity hero=日奈（礼服） 武将库=37
+  [批次] total=20 done=5 本页 2026-10-27T15:58:12.765Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0
+第 6/20 局：✅ over 用时 14s 新增报错行 0 存活 7 武将：日奈（礼服） / 凯伊 / 未花（泳装） / 优香 / 妮露（邦尼） / 若藻（泳装） / 巴巴托斯
+  [下一局] 开局 mode=identity hero=日奈（泳装） 武将库=37
+  [批次] total=20 done=6 本页 2026-10-27T15:58:29.770Z
+  [进局] 存活=8 auto=true 事件=chooseBool:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+第 7/20 局：✅ over 用时 30s 新增报错行 0 存活 3 武将：花子 / 摩拉克斯 / 花子（泳装）
+  [下一局] 开局 mode=identity hero=日奈 武将库=37
+  [批次] total=20 done=7 本页 2026-10-27T15:59:03.642Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-phaseDraw:2<-phase:9<-phaseLoop:0
+第 8/20 局：✅ over 用时 5s 新增报错行 0 存活 7 武将：日奈 / 凯伊 / 妮露（制服） / 亚子 / 谋孟获 / 未花（泳装） / 孙登
+  [下一局] 开局 mode=identity hero=爱丽丝（女仆） 武将库=37
+  [批次] total=20 done=8 本页 2026-10-27T15:59:11.988Z
+  [进局] 存活=8 auto=true 事件=useCard:8<-chooseUseTarget:1<-yomi_ba_loushui:0<-trigger:0<-arrangeTrigger:0
+第 9/20 局：✅ over 用时 17s 新增报错行 0 存活 2 武将：白子（恐怖） / 白子
+  [下一局] 开局 mode=identity hero=爱丽丝 武将库=37
+  [批次] total=20 done=9 本页 2026-10-27T15:59:32.126Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0
+第 10/20 局：✅ over 用时 11s 新增报错行 0 存活 7 武将：爱丽丝 / 妮露（制服） / 日奈 / 庞德 / 未花（泳装） / 白子（恐怖） / 优香
+  [下一局] 开局 mode=identity hero=爱丽丝（临战） 武将库=37
+  [批次] total=20 done=10 本页 2026-10-27T15:59:46.046Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_kaidiao:0<-trigger:0<-arrangeTrigger:0
+第 11/20 局：✅ over 用时 8s 新增报错行 0 存活 7 武将：爱丽丝（临战） / 若藻 / 白子（骑行） / 庞德 / 谋于禁 / 优香 / 亚子
+  [下一局] 开局 mode=identity hero=凯伊 武将库=37
+  [批次] total=20 done=11 本页 2026-10-27T15:59:56.950Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_kaidiao:0<-trigger:0<-arrangeTrigger:0
+    · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=shan:0<-useCard:12<-chooseToUse:4<-sha:0<-useCard:12
+第 12/20 局：✅ over 用时 35s 新增报错行 0 存活 3 武将：妮露（邦尼） / 凯伊 / 优香（睡衣）
+  [下一局] 开局 mode=identity hero=优香 武将库=37
+  [批次] total=20 done=12 本页 2026-10-27T16:00:35.259Z
+  [进局] 存活=8 auto=true 事件=chooseTarget:0<-yomi_ba_qianpai3:0<-trigger:0<-arrangeTrigger:0<-game:5
+第 13/20 局：✅ over 用时 29s 新增报错行 0 存活 3 武将：未花（泳装） / 谋孟获 / 星野（临战）防御
+  [下一局] 开局 mode=identity hero=优香（体操） 武将库=37
+  [批次] total=20 done=13 本页 2026-10-27T16:01:08.477Z
+  [进局] 存活=8 auto=true 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+第 14/20 局：✅ over 用时 12s 新增报错行 0 存活 4 武将：优香（体操） / 巴巴托斯 / 星野 / 花子（泳装）
+  [下一局] 开局 mode=identity hero=优香（睡衣） 武将库=37
+  [批次] total=20 done=14 本页 2026-10-27T16:01:25.051Z
+  [进局] 存活=8 auto=true 事件=useSkill:4<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+    · 心跳 30s 存活=5 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+    · 心跳 61s 存活=5 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+    · 心跳 91s 存活=4 auto=true over=false imchoosing=false 事件=judge:0<-yomi_ba_baoji_buff:0<-trigger:0<-arrangeTrigger:0<-damage:2
+    · 心跳 121s 存活=3 auto=true over=false imchoosing=false 事件=judge:0<-phaseJudge:2<-phase:9<-phaseLoop:0<-game:7
+第 15/20 局：✅ over 用时 123s 新增报错行 0 存活 2 武将：优香 / 亚子
+  [下一局] 开局 mode=identity hero=星野（临战） 武将库=37
+  [批次] total=20 done=15 本页 2026-10-27T16:03:32.681Z
+  [进局] 存活=8 auto=true 事件=chooseControl:0<-yomi_ba_qiehuan:0<-trigger:0<-arrangeTrigger:0<-game:5
+    · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=phase:9<-phaseLoop:0<-game:7<-?:?
+第 16/20 局：✅ over 用时 33s 新增报错行 0 存活 2 武将：星野（临战） / 梓
+  [下一局] 开局 mode=identity hero=亚子 武将库=37
+  [批次] total=20 done=16 本页 2026-10-27T16:04:09.509Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0
+第 17/20 局：✅ over 用时 30s 新增报错行 0 存活 1 武将：梓（泳装）
+  [下一局] 开局 mode=identity hero=亚子（礼服） 武将库=37
+  [批次] total=20 done=17 本页 2026-10-27T16:04:43.095Z
+  [进局] 存活=8 auto=true 事件=lose:5<-discard:0<-chooseToDiscard:4<-yomi_ba_huaxue:0<-trigger:0
+    · 心跳 30s 存活=3 auto=true over=false imchoosing=false 事件=useSkill:2<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0
+第 18/20 局：✅ over 用时 33s 新增报错行 0 存活 2 武将：优香 / 若藻（泳装）
+  [下一局] 开局 mode=identity hero=花子 武将库=37
+  [批次] total=20 done=18 本页 2026-10-27T16:05:19.864Z
+  [进局] 存活=8 auto=true 事件=gain:4<-draw:0<-yomi_ba_chongneng2:0<-trigger:0<-arrangeTrigger:0
+第 19/20 局：✅ over 用时 18s 新增报错行 0 存活 4 武将：梓（泳装） / 白子 / 妮露 / 爱丽丝
+  [下一局] 开局 mode=identity hero=花子（泳装） 武将库=37
+  [批次] total=20 done=19 本页 2026-10-27T16:05:41.486Z
+  [进局] 存活=8 auto=true 事件=chooseBool:0<-trigger:0<-arrangeTrigger:0<-phase:7<-phaseLoop:0
+第 20/20 局：✅ over 用时 9s 新增报错行 0 存活 7 武将：花子（泳装） / 妮露（邦尼） / 优香 / 梓 / 爱丽丝（临战） / 摩拉克斯 / 未花
+===== AUTO MATCH FINISHED 2026-10-27T16:05:53.722Z done 20/20 =====（已恢复速度设置）
+  【页面 alert（已改为非阻塞）】错误文件: http://127.0.0.1:8081/card/yomi_pack_name_imply.js?import | 错误信息: get is not defined | 行号: 75 | 列号: 22 | 无名杀版本: 1.11.7 | 构建通道: dev

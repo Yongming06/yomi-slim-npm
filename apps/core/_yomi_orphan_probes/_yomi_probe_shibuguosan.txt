@@ -1,0 +1,939 @@
+
+===== 自动+3000ms @ 2026-10-14T04:14:28.626Z =====
+=== 技能存在性 / 全局注册 / trigger 声明 ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+
+=== lib.hook.globalskill 里与本卡相关的键 ===
+(没有任何 globalskill 键包含 shibuguosan)
+
+=== 全部 globalskill 键（前 40）===
+
+
+=== hookmap 关键事件是否打开 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== 盒子 / 场上状态 ===
+game.__yomiShibuguosan = null
+players=
+
+=== addGlobalSkill 返回值实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+重新调用后 globalskill 相关键: []
+
+===== 自动+10000ms @ 2026-10-14T04:14:35.634Z =====
+=== 技能存在性 / 全局注册 / trigger 声明 ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+
+=== lib.hook.globalskill 里与本卡相关的键 ===
+(没有任何 globalskill 键包含 shibuguosan)
+
+=== 全部 globalskill 键（前 40）===
+
+
+=== hookmap 关键事件是否打开 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== 盒子 / 场上状态 ===
+game.__yomiShibuguosan = null
+players=
+
+=== addGlobalSkill 返回值实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+重新调用后 globalskill 相关键: []
+
+===== 自动+25000ms @ 2026-10-14T04:14:50.627Z =====
+=== 技能存在性 / 全局注册 / trigger 声明 ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在lib.skill.global=false trigger=(无 trigger) 无hook
+
+=== lib.hook.globalskill 里与本卡相关的键 ===
+(没有任何 globalskill 键包含 shibuguosan)
+
+=== 全部 globalskill 键（前 40）===
+
+
+=== hookmap 关键事件是否打开 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== 盒子 / 场上状态 ===
+game.__yomiShibuguosan = null
+players=
+
+=== addGlobalSkill 返回值实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+重新调用后 globalskill 相关键: []
+
+===== auto+2000ms @ 2026-10-14T04:15:29.635Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+12000ms @ 2026-10-14T04:15:39.639Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+30000ms @ 2026-10-14T04:15:57.630Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== import测试 @ 2026-10-14T04:17:01.833Z =====
+=== 直接 import /card/yomi_pack_sanguo.js ===
+import 成功
+导出键: default, type
+m.type = "card"
+default 存在 = true
+default.name = yomi_pack_sanguo
+default.skill 里的 key 数 = 13
+  yomi_caoshibingfa_shibuguosan_skill -> true
+  yomi_caoshibingfa_shibuguosan_prevent -> true
+  yomi_caoshibingfa_shibuguosan_lock -> true
+  yomi_caoshibingfa_shibuguosan_clear -> true
+
+===== auto+2000ms @ 2026-10-14T04:17:04.616Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+12000ms @ 2026-10-14T04:17:14.678Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+30000ms @ 2026-10-14T04:17:32.617Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== import测试 @ 2026-10-14T04:18:27.896Z =====
+=== 直接 import /card/yomi_pack_sanguo.js ===
+import 成功
+导出键: default, type
+m.type = "card"
+default 存在 = true
+default.name = yomi_pack_sanguo
+default.skill 里的 key 数 = 13
+  yomi_caoshibingfa_shibuguosan_skill -> true
+  yomi_caoshibingfa_shibuguosan_prevent -> true
+  yomi_caoshibingfa_shibuguosan_lock -> true
+  yomi_caoshibingfa_shibuguosan_clear -> true
+
+===== auto+2000ms @ 2026-10-14T04:18:30.617Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+12000ms @ 2026-10-14T04:18:40.627Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+30000ms @ 2026-10-14T04:18:58.633Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== tick12 @ 2026-10-14T04:19:28.624Z =====
+--- tick 12 ---
+lib.card 里本卡存在 = false
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+bak: lib.card 定义数 = 203  lib.skill 数 = 227
+  yomi_caoshibingfa_shibuguosan_skill: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_prevent: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_lock: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_clear: 定义=false global=false trigger=(无)
+globalskill 相关键 = []
+hookmap: damageBegin1=undefined recoverBegin=undefined phaseAfter=undefined
+盒子 = null
+players = 
+
+===== tick24 @ 2026-10-14T04:20:28.625Z =====
+--- tick 24 ---
+lib.card 里本卡存在 = false
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+bak: lib.card 定义数 = 203  lib.skill 数 = 227
+  yomi_caoshibingfa_shibuguosan_skill: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_prevent: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_lock: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_clear: 定义=false global=false trigger=(无)
+globalskill 相关键 = []
+hookmap: damageBegin1=undefined recoverBegin=undefined phaseAfter=undefined
+盒子 = null
+players = 
+
+===== import测试 @ 2026-10-14T04:20:40.991Z =====
+=== 直接 import /card/yomi_pack_sanguo.js ===
+import 成功
+导出键: default, type
+m.type = "card"
+default 存在 = true
+default.name = yomi_pack_sanguo
+default.skill 里的 key 数 = 13
+  yomi_caoshibingfa_shibuguosan_skill -> true
+  yomi_caoshibingfa_shibuguosan_prevent -> true
+  yomi_caoshibingfa_shibuguosan_lock -> true
+  yomi_caoshibingfa_shibuguosan_clear -> true
+
+===== auto+2000ms @ 2026-10-14T04:20:43.634Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+12000ms @ 2026-10-14T04:20:53.626Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+30000ms @ 2026-10-14T04:21:11.630Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== tick12 @ 2026-10-14T04:21:56.632Z =====
+--- tick 12 ---
+lib.card 里本卡存在 = false
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+bak: lib.card 定义数 = 203  lib.skill 数 = 227
+  yomi_caoshibingfa_shibuguosan_skill: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_prevent: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_lock: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_clear: 定义=false global=false trigger=(无)
+globalskill 相关键 = []
+hookmap: damageBegin1=undefined recoverBegin=undefined phaseAfter=undefined
+盒子 = null
+players = 
+
+===== import测试 @ 2026-10-14T04:25:12.081Z =====
+=== 直接 import /card/yomi_pack_sanguo.js ===
+import 成功
+导出键: default, type
+m.type = "card"
+default 存在 = true
+default.name = yomi_pack_sanguo
+default.skill 里的 key 数 = 13
+  yomi_caoshibingfa_shibuguosan_skill -> true
+  yomi_caoshibingfa_shibuguosan_prevent -> true
+  yomi_caoshibingfa_shibuguosan_lock -> true
+  yomi_caoshibingfa_shibuguosan_clear -> true
+
+===== auto+2000ms @ 2026-10-14T04:25:14.624Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+12000ms @ 2026-10-14T04:25:24.626Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+30000ms @ 2026-10-14T04:25:42.626Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== tick12 @ 2026-10-14T04:26:56.628Z =====
+--- tick 12 ---
+lib.card 里本卡存在 = false
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+bak: lib.card 定义数 = 203  lib.skill 数 = 227
+  yomi_caoshibingfa_shibuguosan_skill: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_prevent: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_lock: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_clear: 定义=false global=false trigger=(无)
+globalskill 相关键 = []
+hookmap: damageBegin1=undefined recoverBegin=undefined phaseAfter=undefined
+盒子 = null
+players = 
+
+===== import测试 @ 2026-10-14T04:27:07.966Z =====
+=== 直接 import /card/yomi_pack_sanguo.js ===
+import 成功
+导出键: default, type
+m.type = "card"
+default 存在 = true
+default.name = yomi_pack_sanguo
+default.skill 里的 key 数 = 13
+  yomi_caoshibingfa_shibuguosan_skill -> true
+  yomi_caoshibingfa_shibuguosan_prevent -> true
+  yomi_caoshibingfa_shibuguosan_lock -> true
+  yomi_caoshibingfa_shibuguosan_clear -> true
+
+===== auto+2000ms @ 2026-10-14T04:27:10.623Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+12000ms @ 2026-10-14T04:27:20.634Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== auto+30000ms @ 2026-10-14T04:27:38.636Z =====
+=== 本包是否被加载 ===
+lib.card[yomi_caoshibingfa_shibuguosan] = false
+lib.skill 总数 = 227
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+
+=== 4 技能：定义 / 全局注册 / trigger ===
+yomi_caoshibingfa_shibuguosan_skill
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_prevent
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_lock
+   定义=false 在global=false trigger=(无 trigger) 无hook
+yomi_caoshibingfa_shibuguosan_clear
+   定义=false 在global=false trigger=(无 trigger) 无hook
+
+=== globalskill 中与本卡相关的键 ===
+(无)
+
+=== globalskill 全部键 (前 60) ===
+(空)
+
+=== hookmap 关键事件 ===
+damageBegin1 = undefined
+recoverBegin = undefined
+phaseAfter = undefined
+chooseToRespond = undefined
+
+=== addGlobalSkill 实测 ===
+yomi_caoshibingfa_shibuguosan_skill 未定义，跳过
+yomi_caoshibingfa_shibuguosan_prevent 未定义，跳过
+yomi_caoshibingfa_shibuguosan_lock 未定义，跳过
+yomi_caoshibingfa_shibuguosan_clear 未定义，跳过
+实测后相关键: []
+
+=== 场上 ===
+game.__yomiShibuguosan = null
+players = 
+
+===== tick12 @ 2026-10-14T04:28:56.631Z =====
+--- tick 12 ---
+lib.card 里本卡存在 = false
+lib.skill.global = ["yomi_ba_jietou_viewguard"]
+bak: lib.card 定义数 = 203  lib.skill 数 = 227
+  yomi_caoshibingfa_shibuguosan_skill: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_prevent: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_lock: 定义=false global=false trigger=(无)
+  yomi_caoshibingfa_shibuguosan_clear: 定义=false global=false trigger=(无)
+globalskill 相关键 = []
+hookmap: damageBegin1=undefined recoverBegin=undefined phaseAfter=undefined
+盒子 = null
+players = 

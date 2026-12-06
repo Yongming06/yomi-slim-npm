@@ -1,0 +1,79 @@
+{
+  "v": 1,
+  "kind": "ab_plan",
+  "seed": 20261207,
+  "target": "yomi_ba_neru",
+  "games": [
+    {
+      "idx": 1,
+      "identity": "fan"
+    },
+    {
+      "idx": 2,
+      "identity": "fan"
+    },
+    {
+      "idx": 3,
+      "identity": "zhong"
+    },
+    {
+      "idx": 4,
+      "identity": "fan"
+    },
+    {
+      "idx": 5,
+      "identity": "zhong"
+    },
+    {
+      "idx": 6,
+      "identity": "zhu"
+    },
+    {
+      "idx": 7,
+      "identity": "zhu"
+    },
+    {
+      "idx": 8,
+      "identity": "fan"
+    },
+    {
+      "idx": 9,
+      "identity": "fan"
+    },
+    {
+      "idx": 10,
+      "identity": "zhong"
+    },
+    {
+      "idx": 11,
+      "identity": "nei"
+    },
+    {
+      "idx": 12,
+      "identity": "nei"
+    },
+    {
+      "idx": 13,
+      "identity": "fan"
+    },
+    {
+      "idx": 14,
+      "identity": "fan"
+    },
+    {
+      "idx": 15,
+      "identity": "fan"
+    },
+    {
+      "idx": 16,
+      "identity": "zhong"
+    }
+  ],
+  "mix": {
+    "zhu": 2,
+    "zhong": 4,
+    "fan": 8,
+    "nei": 2
+  },
+  "generatedBy": "gen_ab_plan.mjs"
+}

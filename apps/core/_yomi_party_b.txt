@@ -1,0 +1,32 @@
+# ============================================================================
+# 跑批「待测武将名单」—— 组 A（千禧年 11 + 圣三一 6 = 17 名）
+# ============================================================================
+# 规则（由 _yomi_roster_tuning.js 读取）：
+#   · 一行一个武将 id；# 开头为注释；逗号分隔也认
+#   · 每局按「保底轮转」从中选 4 名上场：第 1 名 = 主视角，其余 3 名强制入座
+#   · 已经出场次数比「倒数第二少的武将」还少 3 局及以上的 → 下一局保底上场；
+#     候补超过 4 人时按批次种子随机取 4，剩下的下一局继续参与判定
+#   · 换组：把 _yomi_party_b.txt 的内容覆盖到本文件即可（或控制台 __yomiPartySwap()）
+#   · 不在名单里的武将不会被强制上场（随机座位仍会从将池里抽，官方包也在其中）
+# ============================================================================
+
+# —— 千禧年（11）——
+yomi_ba_yuuka
+yomi_ba_yuuka_gym
+yomi_ba_yuuka_pajama
+yomi_ba_key
+yomi_ba_neru
+yomi_ba_neru_uniform
+yomi_ba_neru_bunny
+yomi_ba_alice
+yomi_ba_alice_battle
+yomi_ba_alice_maid
+yomi_ba_rio_battle
+
+# —— 圣三一（6）——
+yomi_ba_mika
+yomi_ba_mika_swim
+yomi_ba_azusa
+yomi_ba_azusa_swim
+yomi_ba_hanako
+yomi_ba_hanako_swim

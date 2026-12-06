@@ -1,0 +1,201 @@
+<!doctype html>
+
+<head>
+	<meta charset="UTF-8" />
+	<!-- 不自动检查电话号码 -->
+	<meta name="format-detection" content="telephone=no" />
+	<!-- 手机端网页不显示地址栏 -->
+	<meta name="mobile-web-app-capable" content="yes" />
+	<!-- 禁止缩放 手机端全屏 -->
+	<meta name="viewport" content="user-scalable=no, viewport-fit=cover" />
+	<title>无名杀</title>
+	
+	<script>
+		// ====================================================================
+		// 【仅本地开发生效】游戏报错自动落盘，供开发者/AI 事后排查（不会出现在联机/正式环境）
+		//   落盘位置：<游戏根>/_yomi_errors.log（走游戏自己的文件后端，dev 下即 apps/core/）
+		//   内容：时间 + 错误信息 + 当时的 _status.event 事件链 + 栈
+		// ====================================================================
+		(function () {
+			const isDev = /^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);
+			if (!isDev) return;
+			const FILE = "_yomi_errors.log";
+			let queue = Promise.resolve();
+			const describeEvent = () => {
+				try {
+					const evt = window._status && window._status.event;
+					if (!evt) return "(无 _status.event)";
+					const names = [];
+					let cur = evt;
+					for (let i = 0; i < 6 && cur; i++) {
+						names.push((cur.name || "?") + (cur.step != null ? ":" + cur.step : ""));
+						cur = cur.getParent ? cur.getParent() : null;
+					}
+					return names.join(" <- ");
+				} catch (e) {
+					return "(读取事件链失败: " + e + ")";
+				}
+			};
+			const append = text => {
+				queue = queue
+					.then(async () => {
+						let old = "";
+						try {
+							const r = await fetch("/readFileAsText?fileName=" + FILE);
+							const j = await r.json();
+							if (j && j.success && typeof j.data === "string") old = j.data;
+						} catch (e) {}
+						const line =
+							"\n===== " +
+							new Date().toISOString() +
+							" =====\n" +
+							text +
+							"\n当时事件链: " +
+							describeEvent() +
+							"\n";
+						const data = Array.from(new TextEncoder().encode(old + line));
+						await fetch("/writeFile", {
+							method: "POST",
+							headers: { "Content-Type": "application/json" },
+							body: JSON.stringify({ path: FILE, data }),
+						});
+					})
+					.catch(() => {});
+			};
+			window.addEventListener("error", e => {
+				append("【window.onerror】" + (e.message || "") + "\n 文件: " + (e.filename || "?") + ":" + (e.lineno || "?") + ":" + (e.colno || "?") + "\n 栈: " + (e.error && e.error.stack ? e.error.stack : "(无)"));
+			});
+			window.addEventListener("unhandledrejection", e => {
+				const r = e.reason;
+				append("【unhandledrejection】" + (r && r.message ? r.message : String(r)) + "\n 栈: " + (r && r.stack ? r.stack : "(无)"));
+			});
+			const origError = console.error;
+			console.error = function (...args) {
+				try {
+					append("【console.error】" + args.map(a => (a && a.stack ? a.stack : String(a))).join(" "));
+				} catch (e) {}
+				return origError.apply(console, args);
+			};
+			// 提供一个手动探针：控制台执行 __yomiProbe("说明") 即可把当前事件链写进日志
+			window.__yomiProbe = msg => append("【手动探针】" + (msg || ""));
+		})();
+	</script>
+	<script>
+		"use strict";
+		(() => {
+			window.onerror = function (msg, src, line, column, err) {
+				let str = `错误文件: ${typeof src == "string" && src.length > 0 ? decodeURI(src) : "未知文件"}`;
+				str += `\n错误信息: ${msg}`;
+				str += `\n行号: ${line}`;
+				str += `\n列号: ${column}`;
+				if (err && err.stack) str += "\n" + decodeURI(err.stack);
+				console.error(str);
+				alert(str);
+			};
+			const STACK_REGEXP = /^\s*at .*(\S+:\d+|\(native\))/m;
+			const errorList = [];
+			function extractLocation(urlLike) {
+				// 不存在地址信息的字符串
+				if (!/:/.test(urlLike)) {
+					return [urlLike];
+				}
+
+				// 捕获位置用到的正则
+				const regExp = /(.+?)(?::(\d+))?(?::(\d+))?$/;
+				const parts = regExp.exec(urlLike.replace(/[()]/g, ""));
+
+				// @ts-ignore
+				return [parts[1], parts[2] || void 0, parts[3] || void 0];
+			}
+			window.onunhandledrejection = async event => {
+				event.promise.catch(error => {
+					console.log(error);
+					// 如果`error`是个错误，则继续处理
+					if (error instanceof Error) {
+						// 如果已经处理过该错误，则不再处理
+						if (errorList.includes(error)) return;
+						errorList.push(error);
+						// 如果`error`拥有字符串形式的报错栈堆，且报错栈堆确实符合v8的stack
+						if (typeof error.stack === "string" && STACK_REGEXP.test(error.stack)) {
+							// 获取符合栈堆信息的字符串，一般来说就是从第二行开始的所有行
+							// 为了处理eval的情况，故必须获取完行数
+							let lines = error.stack.split("\n").filter(line => STACK_REGEXP.test(line));
+
+							// 提供类型信息防止vscode报错
+							/**
+							 * @type {string | undefined}
+							 */
+							let fileName = void 0;
+
+							/**
+							 * @type {number | undefined}
+							 */
+							let line = void 0;
+
+							/**
+							 * @type {number | undefined}
+							 */
+							let column = void 0;
+
+							// 从第一条开始遍历，一直遍历到不存在eval的位置
+							for (let currentLine = 0; currentLine < lines.length; ++currentLine) {
+								if (/\(eval /.test(lines[currentLine])) continue;
+
+								let formatedLine = lines[currentLine]
+									.replace(/^\s+/, "")
+									.replace(/\(eval code/g, "(")
+									.replace(/^.*?\s+/, "");
+
+								const location = formatedLine.match(/ (\(.+\)$)/);
+								if (location) formatedLine = formatedLine.replace(location[0], "");
+
+								const locationParts = extractLocation(location ? location[1] : formatedLine);
+
+								fileName = ["eval", "<anonymous>"].includes(locationParts[0]) ? void 0 : locationParts[0];
+								line = Number(locationParts[1]);
+								column = Number(locationParts[2]);
+								break;
+							}
+
+							// @ts-ignore
+							window.onerror(error.message, fileName, line, column, error);
+						}
+						// 反之我们只能不考虑报错文件信息，直接调用onerror
+						else {
+							try {
+								// @ts-ignore
+								let [_, src = void 0, line = void 0, column = void 0] = /at\s+.*\s+\((.*):(\d*):(\d*)\)/i.exec(error.stack.split("\n")[1]);
+								if (typeof line == "string") line = Number(line);
+								if (typeof column == "string") column = Number(column);
+								// @ts-ignore
+								window.onerror(error.message, src, line, column, error);
+							} catch (e) {
+								window.onerror(error.message, "", 0, 0, error);
+							}
+						}
+					}
+				});
+			};
+		})();
+	</script>
+	<script type="module" src="./noname/entry.ts"></script>
+	<!-- dev 专用：停止守卫（BUG-002）—— 必须排在 devtools **之前**：
+	     它用 top-level await 读 _yomi_stop.flag，让挂具的续跑分支（_yomi_devtools.js:1842）
+	     在页面加载那一刻就拿不到批次状态 ⇒ 不再「一打开就自动托管」。封版区挂具零改动。 -->
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_stop_guard.js"></script> -->
+	<!-- dev 专用：自动对局回归测试（仅 127.0.0.1 生效，见文件头注释） -->
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_devtools.js"></script> -->
+	<!-- AB-001：身份钉死（只读 localStorage["_yomi_ab_plan"]，缺键零动作）；落在 roster_tuning 之前装钩，保证身份调用序干净 -->
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_identity_pin.js"></script> -->
+	<!-- dev 专用：探针通道（只读 Hook → _yomi_test_logs/run-<stamp>.log）；必须在 devtools 之后 -->
+	<script type="module" src="./_yomi_probe.js"></script>
+	<!-- yomi dev-only: cheat immediate -->
+	<script type="module" src="./_yomi_cheat_immediate.js"></script>
+	<!-- yomi: 详情悬浮窗固定右下角（仅覆盖 #nodeintro 样式，回应 2026-12-05） -->
+	<script type="module" src="./_yomi_ui_intro_corner.js"></script>
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_roster_tuning.js"></script> -->
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_selfheal.js"></script> -->
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_hangtrace.js"></script> -->
+	<!-- dev 专用：终局探针（MVP 自动博弈 AI-Tune → _yomi_test_logs/endgame.jsonl）；只读、非跑批态 no-op -->
+	<!-- [DEV02-隔离] <script type="module" src="./_yomi_endgame_probe.js"></script> -->
+</head>

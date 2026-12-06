@@ -1,0 +1,122 @@
+# 无名杀引擎源码 · 单包 npm 构建工程（yomi-slim-npm）
+
+本仓库是 `Yongming06/yomi-slim-src`（pnpm workspace 版源码仓）的**单包摊平版**：
+根目录只有一个 `package.json`，用 **npm** 即可 `install → build → start`，不再需要 pnpm、不依赖 workspace 协议。
+目的不是改玩法，而是**让构建工程在 npm 下把问题暴露出来**（AI Studio / 普通机器都能直接跑）。
+
+- 上游：`libnoname/noname`（GPL-3.0-only，本仓库保留原 LICENSE）
+- 参考仓（**未改动**）：`Yongming06/yomi-slim-src`
+- 本仓库**不携带** 1.3GB 音频/立绘资产，见下文「裁剪说明」
+
+## 1. 快速开始
+
+要求：**Node.js ≥ 20.19**（实测 Node 24.21 / npm 11.19）。
+
+```bash
+npm install --no-audit --no-fund   # 安装依赖（约 240 个包）
+npm run build                      # 构建到 dist/（产出 dist/index.html）
+npm run start                      # 静态服务：http://0.0.0.0:3000/
+```
+
+其它命令：
+
+| 命令 | 作用 |
+|---|---|
+| `npm run dev` | Vite dev server（`0.0.0.0:3000`）+ 文件后端（`127.0.0.1:8089`，`/readFile` `/writeFile` 等 dev 接口） |
+| `npm run serve` | 等同 `npm run start`（只起静态服务，不重新构建） |
+| `npm run clean` | 删除 `dist/`、`apps/core/dist/`、`packages/jit/dist/` |
+
+环境变量（`npm run start` / `serve`）：`HOST`（默认 `0.0.0.0`）、`PORT`（默认 `3000`）、`SERVE_DIR`（默认 `dist`）。
+
+## 2. 目录结构
+
+```
+.
+├── package.json            # 唯一的包清单（原 apps/core + packages/* + 根脚本的依赖合并于此）
+├── tsconfig.json           # 原仓库根 tsconfig（slim 裁剪时丢失，已补回，否则 jit 的 d.ts 构建失败）
+├── apps/core/              # 引擎本体（原 pnpm workspace 的 noname 包）
+│   ├── index.html / noname.js / vite.config.ts
+│   ├── scripts/build.ts    # 引擎 vite 构建（已去掉 @noname/jit 包名依赖）
+│   ├── noname/ character/ card/ mode/ layout/ theme/ game/ typings/
+│   └── image|audio|font|extension/   # 空占位（.gitkeep）
+├── packages/
+│   ├── jit/                # Vite 插件（src 为源码，构建时先用 tsup 编到 packages/jit/dist）
+│   ├── fs/                 # dev 用文件后端（fastify；`npm run dev` 起在 8089）
+│   ├── server/             # 联机服务端源码（不参与本构建，保留备查）
+│   └── extension/          # 空（扩展包脚手架未承接，见 §5）
+├── scripts/
+│   ├── build.ts            # 构建总入口：jit → apps/core → 合并 dist → postbuild-fix
+│   ├── build-jit.ts        # 用 tsup API 构建 packages/jit
+│   ├── dev.ts              # 并发起 fs 后端 + vite dev
+│   ├── serve.mjs           # 零依赖静态服务器（node:http）
+│   └── postbuild-fix.ts    # 清 .bak 污染 / 修 index.html 裸名 src / 断言
+├── docs/                   # 空占位（构建会复制到 dist/docs）
+└── dist/                   # 构建产物（git 忽略）
+```
+
+## 3. 从 pnpm workspace 到单包的改造映射
+
+| 原状 | 单包做法 | 原因 |
+|---|---|---|
+| `pnpm-workspace.yaml` + 各子包 `package.json`（含 `workspace:*`） | 全部删除，依赖合并进根 `package.json` | npm 不支持 `workspace:` 协议，`npm install` 直接失败 |
+| 根 `pnpm -F noname... build` | 根 `scripts/build.ts` 直接以 `apps/core` 为 cwd 调 `apps/core/scripts/build.ts` | 去掉包管理器过滤能力 |
+| `pnpm -F @noname/jit build`（tsup CLI） | `scripts/build-jit.ts` 调 tsup **API**，显式 `cwd` + POSIX 绝对路径 | 见问题 2/3 |
+| `import jit from "@noname/jit"` | `apps/core/scripts/build.ts` 顶层 `await import("../../../packages/jit/dist/index.js")` | 单包后没有 `@noname/jit` 包名可解析；jit 由根构建先行产出 |
+| `pnpm -F ./packages/extension/** build` | 未承接（扩展脚手架依赖 workspace 的 `noname` 包） | 见 §5「未承接项」 |
+| `pnpm -F @noname/fs dev` | `scripts/dev.ts` 用 `node + tsx` 直接跑 `packages/fs/src/entry.ts` | 不依赖包管理器 |
+| 生产静态服务（原用 `@noname/fs` 起在 8089） | `scripts/serve.mjs`（node:http，零依赖，0.0.0.0:3000） | 生产态只需读文件；也避免把带写接口的 dev 后端暴露出去 |
+| `import.meta.main` 判断入口 | 构建脚本直接 `await main()` | `import.meta.main` 只在 Node ≥ 24.2 存在，AI Studio 常见 Node 20/22 会「静默不执行」 |
+
+## 4. npm 下暴露的问题清单（本仓库实际遇到 + 修法）
+
+> 全部在**全新目录、全新 `npm install`**下复现；日志见交付回执中的 `_work/evidence/NPMSINGLE01-20261206/`。
+
+| # | 报错 / 现象 | 根因 | 修法 |
+|---|---|---|---|
+| 1 | `npm install` 失败：`Unsupported URL Type "workspace:"` | 子包依赖写的是 `@noname/fs`/`@noname/jit`: `workspace:*`（pnpm 专有协议） | 删除所有子包 `package.json`，依赖平铺到根；源码改用相对路径 / 直接调用 |
+| 2 | `tsup` 报 `Could not resolve "src/index.ts"` | 编程式 `build()` 不按 `process.chdir()` 解析相对 entry | 显式传 `cwd: packages/jit`，entry 用**绝对**路径 |
+| 3 | `tsup` 报 `Cannot find ...\packages\jit\src\index.ts`（文件明明存在） | entry 走 `tinyglobby.glob()`，**Windows 反斜杠绝对路径匹配不到** | entry/outDir 统一转 POSIX（`\` → `/`） |
+| 4 | `tsup` dts 阶段 TS2792/TS1192/TS1343（找不到 `vite`、`fs` 无默认导出、`import.meta` 不允许） | slim 裁剪时**丢了根 `tsconfig.json`**，TS 退回默认配置 | 补回根 `tsconfig.json`（target/module ESNext、moduleResolution Bundler、esModuleInterop） |
+| 5 | 引擎构建报 `ReferenceError: jit is not defined` | 把 jit 的 `await import()` 放进了 `main()` 作用域，而 `buildSelf()` 在 main 外 | 提到模块顶层 `const { default: jit } = await import(...)` |
+| 6 | `viteStaticCopy` / 合并步骤 `ENOENT`（`font`、`audio`、`image`、`extension`、`docs`） | 裁剪仓只有源码，这些资源目录本就不存在 | 建空占位目录 + `.gitkeep`；合并脚本对缺失目录只告警不失败 |
+| 7 | `[vite:define] remove C:\...\Temp\esbuild-xxx: Access is denied.` | **宿主环境坑（非本仓库逻辑）**：esbuild 在 transform 大文件（本例 `eslint-linter-browserify/linter.mjs`，4.1 MB）时会写临时文件再删；在 **DSH 工作区路径下**删除必失败。同一份 `esbuild.exe`（sha256 相同、0.27.3/0.27.7 均试）放到工作区外（`D:\tmp-esb-test`、`%TEMP%`）即正常 | **构建放到工作区外目录执行**（本仓库验收即如此）；代码层面无需改动。若再遇到，用 `npm run build` 的日志定位是否又是该路径问题 |
+| 8 | `npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts` | npm 11.19 新增安装脚本白名单（`esbuild`/`core-js-bundle` 的 postinstall 未执行） | 不影响：esbuild 的平台二进制来自 optionalDependency `@esbuild/win32-x64`，postinstall 只是校验；`core-js-bundle` 的 postinstall 只是捐赠提示。无需 `install-scripts approve` |
+| 9 | 构建末尾 `fatal: not a git repository` | `apps/core/scripts/build.ts` 的 `writeBuildInfo()` 会取 `git rev-parse HEAD`，非 git 环境取不到 | 已 try/catch，commit 记 `local`，属预期。正式发布时在 git 仓库内构建即可带上 commit |
+
+## 5. 裁剪说明与已知 404
+
+- 仓库**不含** `image/`、`audio/`、`font/`、`extension/` 的真实资产（上游约 1.3 GB），只留空占位目录。
+- 因此**构建可以通过、页面可以打开**，但以下资源会 404，属**预期**：
+  - `/image/character/*.jpg`、`/image/card/*.png` 等立绘/卡图；
+  - `/audio/**` 音效与语音；
+  - `/font/**` 字体；
+  - `/extension/**` 扩展内容。
+- 已知小瑕疵（**上游同款行为，不影响启动**）：`dist/index.html` 的 importmap 里 `pinyin-pro` 指向
+  `/node_modules/pinyin-pro/dist/index.js`，而 Vite 实际产出的是 `dist/node_modules/pinyin-pro/dist/esm/index.js`；
+  当前构建产物中**没有任何裸 `pinyin-pro` import**，所以不会被请求。若要给扩展用裸导入，请改 importmap 指向 `esm/index.mjs`。
+- **未承接项（不是静默删功能，是明示不做）**：
+  - `init:extension` 扩展脚手架：模板依赖 pnpm workspace 的 `noname` 包，npm 单包下无法成立；
+    模板保留在 `scripts/extension-template/`（已去掉 `workspace:*`），源码参考仍在 `yomi-slim-src`。
+  - `lint`：slim 裁剪仓没有 `eslint.config.js`，本工程不提供 lint 脚本。
+  - `packages/server`：联机服务端源码保留，但不在本构建链内（引擎构建不引用它）。
+
+## 6. AI Studio / 容器导入提示
+
+1. 选 **Node.js** 运行时，版本 ≥ 20.19（推荐 22 或 24）。
+2. 构建命令：`npm install && npm run build`；启动命令：`npm run start`。
+3. 服务监听 **`0.0.0.0:3000`**（容器/云 IDE 需要非回环地址才能被代理访问）；`npm run dev` 同样监听 `0.0.0.0:3000`。
+4. `npm run dev` 会额外起 `127.0.0.1:8089` 的文件后端（引擎 dev 专用接口），**不要只暴露 3000 以外的端口**。
+5. 首次 `npm install` 约 240 个包（网络正常时 1–4 分钟）。
+
+## 7. 本次验收记录（2026-12-06）
+
+在**工作区外的全新目录** `D:\tmp-npmbuild-20261206`（不复用任何 node_modules、不使用 pnpm）：
+
+| 步骤 | 命令 | 结果 |
+|---|---|---|
+| 安装 | `npm install --no-audit --no-fund` | EXIT=0，`added 239 packages` |
+| 构建 | `npm run build` | EXIT=0，`dist/` 1,130 个文件 / 62 MB，含 `dist/index.html`；`[postbuild-fix] .bak 清理 0 个 / 裸名 src 修复 4 处 / 断言通过` |
+| 启动 | `npm run start` | `[serve] ... http://0.0.0.0:3000/` |
+| 探活 | `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3000/` | `200`（`/noname/entry.js`、`/game/game.js` 同为 200） |
+
+仓库自身（不含 `node_modules`、`dist`）：**846 个文件 / 30 MB**，无密钥、无 `workspace:` 引用、无锁文件。

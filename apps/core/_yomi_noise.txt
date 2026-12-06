@@ -1,0 +1,9 @@
+# 本体/环境噪声签名（一行一条；tools/yomi_loop_triage.py 会自动学习追加 die audio 类）
+[vite] failed to connect to websocket
+Cannot find lidian when parsing die audio
+Cannot find yuanshao when parsing die audio
+character/yijiang/skill.js:1127
+# 2026-11-04 G20 收官轮：化身包 huashen.filter 在未点化身时读 storage.huashen.owned 崩，
+#   被本期「姐头」（yomi_char_ba/skill.js yomiJietouPassFilter）try/catch 挡住并返回 false。
+#   ⇒ 这是护垫正常生效（不崩、不发动、无副作用），不是我方 bug。按错误信息前缀认，不用文件路径。
+[姐头] 复制技能的 filter 抛错

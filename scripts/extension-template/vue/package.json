@@ -1,0 +1,16 @@
+{
+	"name": "@noname-extension/{{EXTENSION_NAME}}",
+	"author": "{{AUTHOR}}",
+	"license": "GPL-3.0-only",
+	"type": "module",
+	"//engine": "npm 单包工程：引擎依赖由仓库根 package.json 统一提供，扩展构建直接复用根 node_modules（不再使用 workspace:*）",
+	"scripts": {
+		"build": "vite build",
+		"build:watch": "vite build --watch --mode development"
+	},
+	"devDependencies": {
+		"@vitejs/plugin-vue": "^6.0.4",
+		"vite": "^7.3.1",
+		"vite-plugin-static-copy": "^3.2.0"
+	}
+}

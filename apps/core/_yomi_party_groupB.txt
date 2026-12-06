@@ -1,0 +1,32 @@
+# ============================================================================
+# 跑批「待测武将名单」—— 组 B（阿拜多斯 7 + 格黑娜 5 + 百鬼夜行 2 + 原神 3 = 17 名）
+# ============================================================================
+# 用法：把本文件内容覆盖到 _yomi_party.txt 即可（或在控制台执行 __yomiPartySwap()）
+# 说明：星野（临战）只测本体，`yomi_ba_hoshino_atk` / `_def` 两个换装形态不列入
+#       （它们的技能在【换装】流程里顺带验证）
+# ============================================================================
+
+# —— 阿拜多斯（7）——
+yomi_ba_hoshino
+yomi_ba_hoshino_battle
+yomi_ba_hoshino_swim
+yomi_ba_shiroko
+yomi_ba_shiroko_terror
+yomi_ba_shiroko_swim
+yomi_ba_shiroko_ride
+
+# —— 格黑娜（5）——
+yomi_ba_ako
+yomi_ba_ako_dress
+yomi_ba_hina
+yomi_ba_hina_swim
+yomi_ba_hina_dress
+
+# —— 百鬼夜行（2）——
+yomi_ba_wakamo
+yomi_ba_wakamo_swim
+
+# —— 原神（3）——
+yomi_barbatos
+yomi_morax
+yomi_leidian

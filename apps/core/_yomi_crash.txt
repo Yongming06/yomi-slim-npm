@@ -1,0 +1,36 @@
+
+2026-11-04T06:40:35.736Z [unhandledrejection] Cannot read properties of undefined (reading 'countCards')
+2026-11-04T22:12:59.008Z [unhandledrejection] Cannot read properties of undefined (reading 'group')
+2026-11-04T23:01:51.211Z [unhandledrejection] event.filterTarget is not a function
+2026-11-05T02:59:16.892Z [unhandledrejection] play() failed because the user didn't interact with the document first.
+2026-11-05T03:00:09.056Z [unhandledrejection] play() failed because the user didn't interact with the document first.
+2026-11-12T12:57:42.179Z [unhandledrejection] sha is not defined
+2026-11-12T12:57:51.016Z [unhandledrejection] sha is not defined
+2026-11-12T12:57:58.507Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:05.213Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:13.175Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:22.030Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:29.002Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:36.263Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:45.282Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:52.075Z [unhandledrejection] sha is not defined
+2026-11-12T12:58:58.935Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:07.396Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:15.270Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:22.774Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:31.307Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:39.320Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:47.002Z [unhandledrejection] sha is not defined
+2026-11-12T12:59:54.459Z [unhandledrejection] sha is not defined
+2026-11-12T13:00:02.069Z [unhandledrejection] sha is not defined
+2026-11-12T13:00:10.869Z [unhandledrejection] sha is not defined
+2026-11-13T10:57:10.306Z [unhandledrejection] Cannot read properties of undefined (reading 'bool')
+2026-11-13T21:38:27.851Z [unhandledrejection] [identity_pin] gameIdx=17 超出计划表 16 行（src=batch）
+2026-11-14T09:35:19.236Z [unhandledrejection] Cannot read properties of undefined (reading 'bool')
+2026-11-15T22:27:19.197Z [unhandledrejection] Cannot read properties of undefined (reading 'bool')
+2026-11-16T00:16:31.730Z [unhandledrejection] Cannot read properties of undefined (reading '0')
+2026-11-17T17:09:41.514Z [unhandledrejection] Cannot read properties of undefined (reading 'startsWith')
+2026-11-17T19:40:36.897Z [unhandledrejection] Cannot read properties of undefined (reading 'bool')
+2026-12-04T21:21:50.873Z [error] Uncaught TypeError: lib.skill.global.add is not a function @ http://127.0.0.1:8097/noname/game/index.js:6336
+2026-12-04T21:23:16.082Z [unhandledrejection] W is not defined
+2026-12-04T21:26:31.231Z [unhandledrejection] play() failed because the user didn't interact with the document first.

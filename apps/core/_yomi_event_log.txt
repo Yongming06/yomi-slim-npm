@@ -1,0 +1,216 @@
+20:14:16 | [game.log] 妮露 的牌被响应且未造成伤害，可以使用【热身】
+20:14:18 | [game.log] 妮露（邦尼） 的牌被响应且未造成伤害，可以使用【热身】
+20:14:18 | [game.log] 妮露（邦尼） 【已生效】等价交换 → 该伤害减半，且 妮露（邦尼） 下一张伤害牌获得吸血
+20:14:19 | [game.log] 凯伊 的牌被响应且未造成伤害，可以使用【热身】
+20:14:19 | [game.log] 凯伊 【已生效】后发制人 → 视为对 妮露（邦尼） 使用【杀】（伤害+1、需连续两张【闪】）
+20:14:19 | [game.log] 谋孙权 【已生效】埃辛诺斯壁垒 → 本次伤害被改为 0，武器耐久 -1（剩 1 ）
+20:14:20 | [用牌] 妮露（邦尼） 使用 折射 | 目标=折射 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:20 | [game.log] 妮露（邦尼） 对 #b自己 使用了 折射
+20:14:21 | [game.log] 妮露（邦尼） 【已生效】折射·单目标牌 → 进入【酒】状态
+20:14:21 | [game.log] 妮露（邦尼） 【结算·折射】展示 1 张手牌，生效 1 条 
+20:14:21 | [game.log] 谋孙权 移去了 一 个 #g【埃辛诺斯壁垒·耐久】
+20:14:21 | [game.log] 谋孙权 【已生效】埃辛诺斯壁垒 → 本次伤害被改为 0，武器耐久 -1（剩 0 ）
+20:14:22 | [game.log] 决斗 【已生效】守护者的力量 → 该锦囊获得【伤害+1】
+20:14:22 | [game.log] 决斗 【已生效】守护者的力量 → 伤害 +1
+20:14:22 | [game.log] 谋孙权 【已生效】守护者的力量 → 带标记的锦囊已打出，能力继承给下一张摸到的锦囊
+20:14:22 | [game.log] 魏延 【已生效】吓退 → 该伤害减半（向下取整）
+20:14:23 | [game.log] 魏延 【已生效】吓退 → 令 谋孙权 弃置装备区内的一张牌
+20:14:23 | [game.log] 谋孙权 的牌被响应且未造成伤害，可以使用【热身】
+20:14:23 | [game.log] 铁索连环 【已生效】守护者的力量 → 该锦囊获得【伤害+1】
+20:14:23 | [game.log] 谋孙权 【已生效】守护者的力量 → 带标记的锦囊已打出，能力继承给下一张摸到的锦囊
+20:14:23 | [game.log] 谋孙权 【已生效】曹氏兵法：倾城而出 → 弃牌阶段弃光 2 张手牌
+20:14:23 | [game.log] 热身 【已生效】守护者的力量 → 该锦囊获得【伤害+1】
+20:14:24 | [用牌] 魏延 使用 换马风波 | 目标=换马风波 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:25 | [game.log] 魏延 【已生效】换马风波 → 魏延 重铸 绝影 （弃置 + 摸 1 张）
+20:14:25 | [game.log] 魏延 【结算·换马风波】 魏延 共重铸 1 匹坐骑
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 界刘禅 没有坐骑可重铸
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 妮露 没有坐骑可重铸
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 妮露（邦尼） 没有坐骑可重铸
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 妮露（邦尼） 没有坐骑可重铸
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 凯伊 没有坐骑可重铸
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 周瑜 没有坐骑可重铸
+20:14:25 | [game.log] 魏延 【未生效】换马风波 → 谋孙权 没有坐骑可重铸
+20:14:28 | [game.log] 魏延 的牌被响应且未造成伤害，可以使用【热身】
+20:14:28 | [game.log] 魏延 【已生效】冰雹 → 视为对 界刘禅 使用了一张【杀】（无视距离与次数）
+20:14:31 | [game.log] 周瑜 选择了 灰流丽之笑
+20:14:31 | [用牌] 周瑜 使用 灰流丽之笑 | 目标=周瑜 | 链[yomi_huiliuli_zhixiao_skill:0<-trigger:0<-arrangeTrigger:0<-gain:0<-wugu:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9]
+20:14:31 | [game.log] 周瑜 对 #b自己 使用了 灰流丽之笑
+20:14:31 | [game.log] 周瑜 【已生效】灰流丽之笑 → 使「五谷丰登」无效
+20:14:33 | [game.log] 妮露（邦尼） 【已生效】索瑞森大帝之锤 → 妮露（邦尼） 额外摸 1 张牌
+20:14:35 | [game.log] 妮露（邦尼） 【已生效】索瑞森大帝之锤 → 妮露 额外摸 1 张牌
+20:14:35 | [game.log] 妮露（邦尼） 【已生效】索瑞森大帝之锤 → 凯伊 额外摸 1 张牌
+20:14:35 | [用牌] 谋孙权 使用 恐惧战马 | 目标=恐惧战马 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:35 | [game.log] 谋孙权 对 #b自己 使用了 恐惧战马
+20:14:35 | [game.log] 谋孙权 【已生效】曹氏兵法：倾城而出 → 你使用的 恐惧战马 不可被响应、不会被无效
+20:14:35 | [game.log] 谋孙权 装备了 恐惧战马
+20:14:35 | [game.log] 热身 【未生效】守护者的力量 → 带标记的锦囊未被打出就离手，标记回收（防随牌泄漏）
+20:14:37 | [game.log] 妮露（邦尼） 【未生效】索瑞森大帝之锤 → 放弃令 谋孙权 额外摸牌
+20:14:37 | [game.log] 妮露（邦尼） 【已生效】索瑞森大帝之锤 → 魏延 额外摸 1 张牌
+20:14:38 | [game.log] 妮露（邦尼） 【未生效】索瑞森大帝之锤 → 放弃令 界刘禅 额外摸牌
+20:14:38 | [game.log] 谋孙权 发动了 【这就不奇怪了】
+20:14:38 | [game.log] 谋孙权 将 #y这就不奇怪了 与上述牌一起打出
+20:14:38 | [用牌] 谋孙权 使用 三军听令，自刎归天! | 目标=三军听令，自刎归天! | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:38 | [game.log] 谋孙权 对 #b自己 使用了 三军听令，自刎归天!
+20:14:38 | [game.log] 谋孙权 【已生效】三军听令，自刎归天! → AI 分支：直接结算自伤（不出【杀】、无响应窗口）
+20:14:39 | [game.log] 谋孙权 【已结算】三军听令，自刎归天! → AI 分支自伤结算完毕
+20:14:39 | [game.log] 谋孙权 的牌被响应且未造成伤害，可以使用【热身】
+20:14:40 | [game.log] 妮露（邦尼） 【未生效】索瑞森大帝之锤 → 放弃令 谋孙权 额外摸牌
+20:14:40 | [game.log] 妮露（邦尼） 【已生效】索瑞森大帝之锤 → 妮露（邦尼） 额外摸 1 张牌
+20:14:43 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCard] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜无 yomi/耐 标记 ｜观察者命中: yomi_reshen_watch×4(首20:14:43/末20:14:43/useCard) yomi_xiaomianhu_watch×2(首20:14:43/末20:14:43/useCard) yomi_buqiguaile_watch×2(首20:14:43/末20:14:43/useCard) ｜事不过三盒: 无
+20:14:44 | [game.log] [热身] FH-001b 已加载（无懈可击 → 三倍）
+20:14:44 | [game.log] 妮露 的牌被响应且未造成伤害，可以使用【热身】
+20:14:46 | [game.log] 孙亮 【已生效】伪造账单 → 已撤销 妮露 的这次回复（ 1 点）
+20:14:46 | [game.log] 孙亮 【已生效】伪造账单 → 妮露 改为流失 1 点体力
+20:14:48 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 梓（泳装） 额外摸 1 张牌
+20:14:48 | [用牌] 未花 使用 世界之树的嫩枝 | 目标=世界之树的嫩枝 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:48 | [game.log] 未花 对 #b自己 使用了 世界之树的嫩枝
+20:14:48 | [game.log] 未花 装备了 世界之树的嫩枝
+20:14:48 | [game.log] 未花 【已生效】世界之树的嫩枝 → 进入装备区，耐久重置为 5
+20:14:49 | [game.log] 未花 【已生效】世界之树的嫩枝 → 结束阶段失去 1 点耐久（ 5 → 4 ）
+20:14:49 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 未花 额外摸 1 张牌
+20:14:49 | [用牌] 李典 使用 猎马风暴 | 目标=猎马风暴 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 李典 没有坐骑可弃置
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 吴国太 没有坐骑可弃置
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 蔡琰 没有坐骑可弃置
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 孙亮 没有坐骑可弃置
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 妮露 没有坐骑可弃置
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 梓 没有坐骑可弃置
+20:14:49 | [game.log] 李典 【已生效】猎马风暴 → 梓（泳装） 的 1 匹坐骑被弃置（ 的卢【♣︎5】 ）
+20:14:49 | [game.log] 李典 【未生效】猎马风暴 → 未花 没有坐骑可弃置
+20:14:49 | [用牌] 李典 使用 曹氏兵法：事不过三 | 目标=曹氏兵法：事不过三 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:49 | [game.log] 李典 对 #b自己 使用了 曹氏兵法：事不过三
+20:14:49 | [game.log] 李典 装备了 曹氏兵法：事不过三
+20:14:50 | [game.log] 李典 的牌被响应且未造成伤害，可以使用【热身】
+20:14:50 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 李典 额外摸牌
+20:14:50 | [用牌] 吴国太 使用 限一锁鸟 | 目标=妮露+梓+梓（泳装）+未花+李典+吴国太+蔡琰+孙亮 | 链[yomi_xianyi_suoniao_skill:0<-trigger:0<-arrangeTrigger:0<-draw:1<-wuzhong:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9]
+20:14:50 | [game.log] 吴国太 对 [object HTMLDivElement],[object HTMLDivElement],[object HTMLDivElement],[object HTMLDivElement],[object HTMLDivElement],[object HTMLDivElement],[object HTMLDivElement],[object HTMLDivElement] 使用了 限一锁鸟
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 吴国太 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 蔡琰 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 孙亮 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 妮露 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 梓 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 梓（泳装） 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 未花 本回合不得从牌堆将牌加入手牌
+20:14:50 | [game.log] 吴国太 【已生效】限一锁鸟 → 李典 本回合不得从牌堆将牌加入手牌
+20:14:51 | [game.log] 吴国太 的牌被响应且未造成伤害，可以使用【热身】
+20:14:51 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 吴国太 额外摸 1 张牌
+20:14:51 | [game.log] 蔡琰 【已生效】游卡之马 → 为 蔡琰 装备了幽灵坐骑（占两个坐骑栏）
+20:14:51 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 蔡琰 额外摸牌
+20:14:51 | [game.log] 孙亮 的牌被响应且未造成伤害，可以使用【热身】
+20:14:52 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 孙亮 额外摸牌
+20:14:53 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 妮露 额外摸 1 张牌
+20:14:54 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 梓 额外摸牌
+20:14:55 | [game.log] 梓（泳装） 的牌被响应且未造成伤害，可以使用【热身】
+20:14:55 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 梓（泳装） 额外摸 1 张牌
+20:14:55 | [game.log] 未花 【已生效】世界之树的嫩枝 → 结束阶段失去 1 点耐久（ 4 → 3 ）
+20:14:55 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 未花 额外摸 1 张牌
+20:14:56 | [game.log] 未花 【已生效】后发制人 → 视为对 李典 使用【杀】（伤害+1、需连续两张【闪】）
+20:14:56 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 李典 额外摸牌
+20:14:56 | [game.log] 吴国太 【未生效】生日蛋糕 → 判定区没有牌，效果无事可做
+20:14:57 | [用牌] 吴国太 使用 守护者的力量 | 目标=守护者的力量 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:14:57 | [game.log] 吴国太 对 #b自己 使用了 守护者的力量
+20:14:57 | [game.log] 吴国太 【已生效】守护者的力量 → 下一张摸到的锦囊牌获得【伤害+1】
+20:14:57 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 吴国太 额外摸 1 张牌
+20:14:57 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 蔡琰 额外摸牌
+20:14:58 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 孙亮 额外摸牌
+20:14:58 | [game.log] 孙亮 【未生效】泡沫幻影 → 应对的是非伤害牌，无事发生
+20:15:05 | [game.log] 李典 的牌被响应且未造成伤害，可以使用【热身】
+20:15:05 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 李典 额外摸牌
+20:15:05 | [game.log] 命苦啊 【已生效】守护者的力量 → 该锦囊获得【伤害+1】
+20:15:05 | [game.log] 命苦啊 【未生效】守护者的力量 → 带标记的锦囊未被打出就离手，标记回收（防随牌泄漏）
+20:15:05 | [game.log] 梓（泳装） 【已生效】索瑞森大帝之锤 → 吴国太 额外摸 1 张牌
+20:15:06 | [game.log] 蔡琰 【已生效】手牌抹杀 → 双方弃光手牌（你 2 张 /  李典 2 张），随后各摸等量
+20:15:06 | [用牌] 蔡琰 使用 恐惧战马 | 目标=恐惧战马 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:15:06 | [game.log] 蔡琰 对 #b自己 使用了 恐惧战马
+20:15:06 | [game.log] 蔡琰 装备了 恐惧战马
+20:15:06 | [game.log] 蔡琰 的牌被响应且未造成伤害，可以使用【热身】
+20:15:06 | [game.log] 梓（泳装） 【未生效】索瑞森大帝之锤 → 放弃令 蔡琰 额外摸牌
+20:15:08 | [game.log] 李典 【事不过三】取消了本回合第 4 次「造成伤害」，本回合此类效果不再生效
+20:15:08 | [game.log] 李典 【已生效】曹氏兵法：事不过三 → 取消了本回合第 4 次「造成伤害」
+20:15:08 | [game.log] 妮露 的牌被响应且未造成伤害，可以使用【热身】
+20:15:11 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCard] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜标记: 界刘禅.yomi_mark_respond=1,花子.yomi_ba_yingying_roundcount=1 ｜观察者命中: yomi_reshen_watch×6(首20:15:11/末20:15:11/useCard) yomi_xiaomianhu_watch×3(首20:15:11/末20:15:11/useCard) yomi_buqiguaile_watch×3(首20:15:11/末20:15:11/useCard) ｜事不过三盒: 无
+20:15:12 | [用牌] 花子 使用 世界之树的嫩枝 | 目标=世界之树的嫩枝 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:15:12 | [game.log] 花子 对 #b自己 使用了 世界之树的嫩枝
+20:15:12 | [game.log] 花子 装备了 世界之树的嫩枝
+20:15:12 | [game.log] 花子 【已生效】世界之树的嫩枝 → 进入装备区，耐久重置为 5
+20:15:12 | [game.log] 花子 移去了 一 个 #g【世界之树的嫩枝·耐久】
+20:15:12 | [game.log] 世界之树的嫩枝 离开装备区（被弃置）
+20:15:12 | [game.log] 花子 【已生效】世界之树的嫩枝 → 亡语触发（被弃置）
+20:15:12 | [game.log] 花子 【已生效】世界之树的嫩枝 → 亡语结算：摸 5 张牌
+20:15:12 | [game.log] 花子 移去了 一 个 #g【世界之树的嫩枝·耐久】
+20:15:12 | [game.log] 花子 【未生效】世界之树的嫩枝 → 本牌不是从装备区离开的，亡语不结算
+20:15:13 | [game.log] 花子 【未生效】神行太保陶商之马 → 判定非黑，目标不变（本回合第 1 次）
+20:15:13 | [用牌] 爱丽丝（女仆） 使用 折射 | 目标=折射 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+20:15:13 | [game.log] 爱丽丝（女仆） 对 #b自己 使用了 折射
+20:15:13 | [game.log] 爱丽丝（女仆） 【已生效】折射·伤害牌 → 从弃牌堆获得 杀 （【杀】）
+20:15:13 | [game.log] 爱丽丝（女仆） 【未生效】折射·响应牌 → 弃牌堆没有【闪】可拿
+20:15:13 | [game.log] 爱丽丝（女仆） 【已生效】折射·单目标牌 → 进入【酒】状态
+20:15:13 | [game.log] 爱丽丝（女仆） 【结算·折射】展示 3 张手牌，生效 2 条 
+20:15:14 | [game.log] [热身] FH-001b 已加载（无懈可击 → 三倍）
+20:15:14 | [game.log] 界刘禅 【已生效】等价交换 → 该伤害减半，且 界刘禅 下一张伤害牌获得吸血
+21:21:54 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCardToBegin] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜无 yomi/耐 标记 ｜观察者命中: 无 ｜事不过三盒: 无
+21:23:15 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCardToBegin] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜无 yomi/耐 标记 ｜观察者命中: 无 ｜事不过三盒: 无
+21:23:46 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCardToBegin] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜无 yomi/耐 标记 ｜观察者命中: 无 ｜事不过三盒: 无
+01:35:00 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCardToBegin] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜无 yomi/耐 标记 ｜观察者命中: 无 ｜事不过三盒: 无
+01:35:00 | [game.log] [观察者] yomi_reshen_watch 首次触发 via useCard
+01:35:01 | [game.log] 孟获 【已生效】手牌抹杀 → 双方弃光手牌（你 5 张 /  陆逊 4 张），随后各摸等量
+01:35:02 | [game.log] [热身] FH-001b 已加载（无懈可击 → 三倍）
+01:35:02 | [game.log] 界诸葛诞 的牌被响应且未造成伤害，可以使用【热身】
+01:35:02 | [game.log] 谋庞统 【已生效】欢愉＊笑点 → 本回合开启「欢愉乘区」（计数器已归零）
+01:35:02 | [game.log] [观察者] yomi_xiaomianhu_watch 首次触发 via tiesuo
+01:35:03 | [用牌] 陆逊 使用 给主公道喜 | 目标=陆逊 | 链[yomi_gezhugong_daoxi_skill:0<-trigger:0<-arrangeTrigger:0<-damage:7<-sha:0<-useCard:12<-chooseToUse:4<-phaseUse:3<-phase:9]
+01:35:03 | [game.log] 陆逊 对 #b自己 使用了 给主公道喜
+01:35:03 | [game.log] 陆逊 【已结算】给主公道喜 → 本牌已使用（响应窗口已消费）
+01:35:03 | [game.log] 陆逊 【已生效】给主公道喜 → 受礼者选择：对来源造成 1 点伤害（ 谋庞统 ）
+01:35:04 | [game.log] 陆逊 【已生效】隼鳞 → 记录了你造成的首次伤害类型： 基本
+01:35:04 | [game.log] 界诸葛诞 【已生效】伊格诺斯之翼 → 把 1 点回复改为对 谋庞统 造成等量伤害
+01:35:07 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 你使用的 杀 不可被响应、不会被无效
+01:35:08 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 弃牌阶段弃光 1 张手牌
+01:35:12 | [game.log] 孟获 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 界诸葛诞 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 陆逊 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 界高顺 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 谋马超 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 界公孙瓒 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 徐庶 【已生效】热身 → 本次结算里出现了【无懈可击】，倍率提升为 3 倍
+01:35:12 | [game.log] 陆逊 【已生效】隼鳞 → 受到的 锦囊 伤害 减半 （ 1 → 0 ）
+01:35:12 | [game.log] 孟获 【已生效】贪婪 → 本回合你之后使用的牌均具有吸血
+01:35:13 | [game.log] 界诸葛诞 【已生效】伊格诺斯之翼 → 把 1 点回复改为对 徐庶 造成等量伤害
+01:35:14 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 你使用的 无中生有 不可被响应、不会被无效
+01:35:15 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 你使用的 杀 不可被响应、不会被无效
+01:35:15 | [game.log] 徐庶 发动了【接着奏乐接着舞】
+01:35:15 | [用牌] 徐庶 使用 接着奏乐接着舞 | 目标=徐庶 | 链[yomi_jiezhe_zouyue_watch:0<-trigger:0<-arrangeTrigger:0<-useCardToPlayer:0<-useCard:6<-chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0]
+01:35:15 | [game.log] 徐庶 对 #b自己 使用了 接着奏乐接着舞
+01:35:15 | [game.log] 徐庶 【已生效】接着奏乐接着舞 → 已把 徐庶 从那次出牌的目标列表排除
+01:35:15 | [game.log] 徐庶 【已生效】接着奏乐接着舞 → 判定区多了一张由本牌转化的 乐不思蜀
+01:35:15 | [game.log] 界高顺 的牌被响应且未造成伤害，可以使用【热身】
+01:35:15 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 弃牌阶段弃光 2 张手牌
+01:35:20 | [game.log] 界高顺 的牌被响应且未造成伤害，可以使用【热身】
+01:35:20 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 弃牌阶段弃光 1 张手牌
+01:35:22 | [game.log] 徐庶 移去了 一 个 #g【埃辛诺斯壁垒·耐久】
+01:35:23 | [用牌] 谋马超 使用 埃辛诺斯壁垒 | 目标=埃辛诺斯壁垒 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+01:35:23 | [game.log] 谋马超 对 #b自己 使用了 埃辛诺斯壁垒
+01:35:23 | [game.log] 谋马超 装备了 埃辛诺斯壁垒
+01:35:23 | [game.log] 谋马超 【已生效】埃辛诺斯壁垒 → 进入装备区，耐久重置为 2
+01:35:24 | [game.log] 孟获 的牌被响应且未造成伤害，可以使用【热身】
+01:35:24 | [game.log] 陆逊 的牌被响应且未造成伤害，可以使用【热身】
+01:35:32 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 弃牌阶段弃光 2 张手牌
+01:35:35 | [game.log] 谋马超 移去了 一 个 #g【埃辛诺斯壁垒·耐久】
+01:35:35 | [game.log] 谋马超 移去了 一 个 #g【埃辛诺斯壁垒·耐久】
+01:35:35 | [game.log] 谋马超 【已生效】埃辛诺斯壁垒 → 本次伤害被改为 0，武器耐久 -1（剩 0 ）
+01:35:35 | [game.log] 界公孙瓒 的牌被响应且未造成伤害，可以使用【热身】
+01:35:35 | [game.log] 界公孙瓒 的牌被响应且未造成伤害，可以使用【热身】
+01:35:37 | [game.log] 界公孙瓒 【已生效】泡沫幻影 → 该伤害减半（向下取整）
+01:35:42 | [game.log] 孟获 的牌被响应且未造成伤害，可以使用【热身】
+01:35:44 | [用牌] 陆逊 使用 曹氏兵法：战无不胜 | 目标=曹氏兵法：战无不胜 | 链[chooseToUse:4<-phaseUse:3<-phase:9<-phaseLoop:0<-game:7<-?:?]
+01:35:44 | [game.log] 陆逊 对 [object HTMLDivElement] 使用了 曹氏兵法：战无不胜
+01:35:44 | [game.log] 谋马超 的应对牌响应了 非伤害类牌 曹氏兵法：战无不胜
+01:35:44 | [game.log] 陆逊 【已生效】隼鳞 → 受到的 基本 伤害 翻倍 （ 2 → 4 ）
+01:35:44 | [game.log] 谋马超 【已生效】暗突袭（弃1张） → 视为对 陆逊 使用【杀】（吸血、无距离次数限制）
+01:35:44 | [game.log] 谋马超 【暗突袭】反击造成濒死， 曹氏兵法：战无不胜 失效
+01:35:44 | [game.log] 谋马超 【已生效】暗突袭（弃1张） → 反击造成濒死，被应对的 曹氏兵法：战无不胜 失效
+01:35:44 | [game.log] 【被取消】曹氏兵法：战无不胜 → 谋马超 被无效，不结算
+01:35:45 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 你使用的 应对 不可被响应、不会被无效
+01:35:45 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 你使用的 杀 不可被响应、不会被无效
+01:35:45 | [game.log] 界高顺 【已生效】曹氏兵法：倾城而出 → 弃牌阶段弃光 0 张手牌
+01:36:00 | [探针] yomi_wuxie_cancel_watch[定义有,全局是,global:eventNeutralized] yomi_jiezhe_zouyue_watch[定义有,全局是,target:useCardToPlayer global:addJudgeBefore] yomi_gezhugong_daoxi_skill[定义有,全局是,global:damageEnd] yomi_buqiguaile_watch[定义有,全局否,player:useCard] yomi_reshen_watch[定义有,全局是,player:useCard/useCardAfter global:eventNeutralized source:damageAfter] yomi_xiaomianhu_watch[定义有,全局是,player:useCardToBegin] yomi_aixinnuosi_bilei_skill[定义有,全局否,player:damageBegin1/equipAfter] yomi_shijiezhishu_nenzhi_skill[定义有,全局否,player:equipAfter/phaseJieshuBegin] yomi_caoshibingfa_shibuguosan_skill[定义有,全局否,global:damageBegin1/damageBegin2/damageBegin3/damageBegin4/recoverBegin/phaseBegin/useCard1/chooseToRespondBegin/chooseToRespondAfter/chooseToUseBegin/chooseToUseAfter] yomi_caoshibingfa_shibuguosan_lock[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_prevent[定义无,全局否,无trigger] yomi_caoshibingfa_shibuguosan_clear[定义无,全局否,无trigger] ｜标记: 界高顺.yomi_mark_aomi=1,界高顺.yomi_mark_respond=1,谋马超.yomi_mark_respond=1 ｜观察者命中: yomi_reshen_watch×222(首01:35:00/末01:35:45/useCard) yomi_xiaomianhu_watch×2(首01:35:02/末01:35:12/tiesuo) ｜事不过三盒: 无
